@@ -1,0 +1,40 @@
+/* Grade horária (D-24). Somente tokens. */
+
+.grade-horaria th,
+.grade-horaria td {
+  vertical-align: top;
+}
+
+/* Primeira coluna fixa na rolagem horizontal (tablet, editor largo). */
+.grade-horaria tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  white-space: nowrap;
+  background: var(--surface-200);
+  border-right: 1px solid var(--border-100);
+}
+
+.grade-horaria__celula {
+  display: flex;
+  flex-direction: column;
+  min-width: 8rem;
+}
+
+.grade-horaria__disciplina {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-horaria__campo {
+  min-width: 9rem;
+}
+
+.grade-horaria__versoes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}

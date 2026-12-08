@@ -1,0 +1,54 @@
+/* Marca do ajuste e conceito da nota (M8, 11.3 e 11.4). Somente tokens. */
+
+/* Marca do ajuste na célula: texto numa pílula; o significado está na palavra, não na cor. */
+.ajuste-marca {
+  display: block;
+  text-align: right;
+}
+
+.ajuste-marca__resumo {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--alvo-toque-minimo);
+  padding: 0 var(--space-2);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-pilula);
+  background: var(--surface-300);
+  color: var(--ink-100);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ajuste-marca__resumo--revisar {
+  border-color: var(--alerta-atencao);
+  background: color-mix(in srgb, var(--alerta-atencao) var(--estado-opacidade-fundo), transparent);
+  color: var(--estado-nao-atingido-texto);
+}
+
+.ajuste-marca__detalhe {
+  margin: var(--space-1) 0 0;
+  padding: var(--space-2);
+  min-width: 12rem;
+  max-width: 16rem;
+  text-align: left;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-100);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  white-space: normal;
+}
+
+.ajuste-marca__detalhe p {
+  margin: 0 0 var(--space-1);
+}
+
+.nota__conceito {
+  display: block;
+  color: var(--ink-200);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+}
+

@@ -1,0 +1,51 @@
+.moldura-acesso {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--space-8) var(--space-4);
+}
+
+.moldura-acesso__painel {
+  width: 100%;
+  max-width: 26rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6) var(--space-5);
+  background: var(--surface-200);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-g);
+}
+
+.moldura-acesso__marca {
+  margin-bottom: var(--space-2);
+}
+
+.moldura-acesso__formulario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.moldura-acesso__link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: var(--alvo-toque-minimo);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.moldura-acesso__texto {
+  color: var(--ink-200);
+}
+
+@media (max-width: 479.98px) {
+  .moldura-acesso {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .moldura-acesso__painel {
+    padding: var(--space-5) var(--space-4);
+  }
+}

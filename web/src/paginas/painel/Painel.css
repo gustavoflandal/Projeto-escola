@@ -1,0 +1,55 @@
+/* Painel: pendências (H-209), lista com régua (M23, ADR-0030). Somente tokens. */
+
+.pendencia__titulo {
+  flex: 1 1 16rem;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.pendencia .acoes {
+  margin-left: auto;
+}
+
+/* Tela de aplicar conteúdo (D-178) */
+
+.aplicar-conteudo__item {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--espaco-2);
+}
+
+.aplicar-conteudo__titulo-aula {
+  font-size: var(--fonte-corpo);
+  font-weight: 600;
+  margin: 0;
+  color: var(--cor-texto-secundario);
+}
+
+.aplicar-conteudo__titulo-conteudo {
+  font-size: var(--fonte-corpo);
+  margin: 0;
+}
+
+.aplicar-conteudo__texto {
+  margin: 0;
+}
+
+.aplicar-conteudo__acao {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-2);
+}
+
+.aplicar-conteudo__checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-1);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.aplicar-conteudo__checkbox input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--cor-primaria);
+}

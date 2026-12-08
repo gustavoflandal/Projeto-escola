@@ -1,0 +1,73 @@
+/* Barra de contexto (M23, T7). Somente tokens. */
+
+.barra-contexto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  min-width: 0;
+}
+
+.barra-contexto__itens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-4);
+  margin: 0;
+  min-width: 0;
+}
+
+.barra-contexto__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+  padding-left: var(--space-3);
+  border-left: 1px solid var(--border-100);
+}
+
+.barra-contexto__item:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.barra-contexto__rotulo {
+  margin: 0;
+  color: var(--ink-300);
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  font-weight: var(--fonte-micro-peso);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.barra-contexto__valor {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 16rem;
+  color: var(--ink-100);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+}
+
+.barra-contexto__trocar {
+  flex: none;
+}
+
+@media (max-width: 1023.98px) {
+  .barra-contexto {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .barra-contexto__itens {
+    gap: 0 var(--space-3);
+  }
+
+  .barra-contexto__valor {
+    max-width: 9rem;
+  }
+}

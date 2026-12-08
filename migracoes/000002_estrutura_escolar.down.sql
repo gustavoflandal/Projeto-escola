@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS dia_letivo;
+DROP TABLE IF EXISTS aluno_responsavel;
+DROP TABLE IF EXISTS responsavel;
+DROP TABLE IF EXISTS aluno;
+DROP TABLE IF EXISTS turma_disciplina;
+DROP TABLE IF EXISTS turma;
+DROP TABLE IF EXISTS bimestre;
+DROP TABLE IF EXISTS ano_letivo;
+DROP TABLE IF EXISTS disciplina;
+DROP TYPE IF EXISTS modalidade_avaliacao;
+DROP TYPE IF EXISTS turno;

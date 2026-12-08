@@ -1,0 +1,254 @@
+
+> alcance-web@0.0.0 predev
+> npm run tokens
+
+
+> alcance-web@0.0.0 tokens
+> node scripts/gerar-tokens.mjs
+
+gerar-tokens: D:\Projeto-Escolar-Alcance\web\src\estilos\tokens.css atualizado.
+
+> alcance-web@0.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v8.3.5[39m  [2mready in [0m[1m374[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5180[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m23:25:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:25:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:26:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:28:52[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:31:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:31:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:31:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:32:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m23:32:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697170990:492:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697170990:14:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m23:33:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/Conteudo.css[22m
+[2m23:33:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/Objetivos.css[22m
+[2m23:33:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/estilos/componentes.css[22m
+[2m23:33:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/estilos/componentes.css[22m
+[2m23:34:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:34:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m23:36:31[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697272698:492:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697272698:14:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx?t=1796697272698:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m23:36:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m23:36:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m23:43:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697407604:497:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697407604:14:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx?t=1796697407604:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m23:55:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:56:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m23:59:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:02:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/turmas/0132f01f-48fc-4ae8-ba5c-ac2459f754d9/chamada/2026-12-08[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m00:02:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/turmas/0132f01f-48fc-4ae8-ba5c-ac2459f754d9/chamada/2026-12-08[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m00:05:56[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697407604:497:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796697407604:14:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx?t=1796697407604:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m00:08:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:09:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:09:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:10:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:14:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/auditoria/AvisoImpressao.tsx[22m
+[2m00:14:28[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m00:18:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ConteudosObjetivos.tsx[22m
+[2m00:40:38[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796699668861:496:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796699668861:13:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx?t=1796699668861:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m00:41:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PainelAlertas.tsx[22m
+[2m00:41:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PainelAlertas.tsx[22m
+[2m00:44:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m00:44:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m00:46:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx, /src/paginas/chamada/PaginaGradeMensal.tsx, /src/paginas/gradeHoraria/PaginaGradeHoraria.tsx, /src/paginas/conteudo/PaginaConteudo.tsx, /src/paginas/chamada/PaginaChamada.tsx, /src/paginas/chamada/AulaExtra.tsx, /src/paginas/chamada/ChamadaDaAula.tsx, /src/paginas/objetivos/ListaObjetivos.tsx[22m
+[2m00:47:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:53:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:53:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:53:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m00:54:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m00:54:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m00:54:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m00:58:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m00:58:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:06:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/admin/PaginaAdmin.tsx, /src/paginas/chamada/PaginaChamada.tsx, /src/paginas/auditoria/PaginaAuditoria.tsx, /src/paginas/contraturno/PaginaAtividades.tsx, /src/paginas/alunos/PaginaAlunos.tsx, /src/paginas/chamada/PaginaGradeMensal.tsx, /src/paginas/gradeHoraria/PaginaGradeHoraria.tsx, /src/paginas/conteudo/PaginaConteudo.tsx, /src/paginas/calendario/PaginaCalendario.tsx, /src/paginas/avaliacao/PaginaAvaliacao.tsx, /src/paginas/notas/PaginaNotas.tsx and 5 more[22m
+[2m01:12:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mWarning: validateDOMNesting(...): <dialog> cannot appear as a child of <tbody>.
+    at dialog
+    at ItemObjetivo (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796701604498:496:25)
+    at tbody
+    at table
+    at div
+    at div
+    at ListaObjetivos (http://localhost:5180/src/paginas/objetivos/ListaObjetivos.tsx?t=1796701604498:13:34)
+    at main
+    at PaginaObjetivos (http://localhost:5180/src/paginas/objetivos/PaginaObjetivos.tsx?t=1796701604498:16:21)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at ProvedorContexto (http://localhost:5180/src/componentes/contexto/ProvedorContexto.tsx:9:36)
+    at LayoutAutenticado
+    at AjudaProvider (http://localhost:5180/src/componentes/ajuda/AjudaContexto.tsx:7:26)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Outlet (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4832:25)
+    at RotaProtegida (http://localhost:5180/src/sessao/RotaProtegida.tsx:7:33)
+    at RenderedRoute (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4203:26)
+    at Routes (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4885:19)
+    at Rotas
+    at ProvedorSessao (http://localhost:5180/src/sessao/ProvedorSessao.tsx:14:34)
+    at ProvedorTema (http://localhost:5180/src/tema/ProvedorTema.tsx:7:32)
+    at App
+    at Router (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:4837:29)
+    at BrowserRouter (http://localhost:5180/node_modules/.vite/deps/react-router-dom.js?v=94103819:7286:26)
+[2m01:14:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/Painel.css[22m
+[2m01:14:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m01:14:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m01:14:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:14:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:15:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:15:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:16:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m01:18:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/auditoria/AvisoImpressao.tsx[22m
+[2m01:39:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:39:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/painel/PaginaPainel.tsx[22m
+[2m01:42:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m01:43:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m01:43:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/paginas/conteudo/PaginaConteudo.tsx[22m
+[2m02:14:17[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/eu[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m02:14:17[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/eu[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2m02:14:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/sessao[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)

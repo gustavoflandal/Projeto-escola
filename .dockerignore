@@ -1,0 +1,13 @@
+.git
+.claude
+bin
+dados
+anexos
+.env
+.env.*
+web/node_modules
+web/dist
+web/coverage
+docs/projeto-alcance
+docs/projeto-lastro
+*.xlsx

@@ -1,0 +1,24 @@
+/* Administração e alunos: só o que as classes da fundação visual não cobrem. */
+
+/* Região de status vazia não pode abrir um vão no espaçamento da seção (gap do .secao). */
+.admin-status:empty {
+  margin-top: calc(-1 * var(--space-4));
+}
+
+/* Texto de apoio abaixo de um título de formulário. */
+.admin-apoio {
+  max-width: 70ch;
+  color: var(--ink-200);
+}
+
+/* Linha do ano letivo: tabela e ação de editar juntas, com respiro entre anos. */
+.admin-ano {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Cabeçalho da coluna de ações: alinhado aos botões, que ficam à direita. */
+.admin-col-acoes {
+  text-align: right;
+}

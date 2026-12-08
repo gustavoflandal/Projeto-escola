@@ -1,0 +1,301 @@
+/* Chamada do dia e grade mensal (M2). Somente tokens. */
+
+.chamada__data {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.chamada__data .campo {
+  flex: 0 1 14rem;
+}
+
+.chamada__botoes-navegacao {
+  margin-left: auto;
+}
+
+.chamada__aviso-titulo {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.chamada__aulas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+  gap: var(--space-2);
+}
+
+.chamada__aulas .grupo-opcoes__legenda {
+  grid-column: 1 / -1;
+}
+
+/* Aula extra (D-25): botão de criar, formulário em linha e exclusão da aula vazia. */
+.chamada__extra {
+  margin-block: var(--space-3);
+}
+
+.chamada__aula-extra {
+  max-width: 40rem;
+}
+
+.chamada__excluir {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-block-end: var(--space-3);
+}
+
+.chamada__barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.chamada__envio {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+  color: var(--ink-200);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Não salvo: tom de atenção (âmbar), com texto; nunca só a cor. */
+.chamada__envio--nao-salvo {
+  color: var(--estado-nao-atingido-texto);
+}
+
+/* ---------- Linhas dos alunos (M23, T8: régua, não cartão por item) ---------- */
+
+.chamada__linhas {
+  /* .lista-regua já dá o filete entre linhas; aqui só o que é específico da chamada. */
+  gap: 0;
+  /* B8 (M23): reserva rolagem para o rodapé fixo não cobrir as últimas linhas — sem esta
+     folga, numa turma pequena a página pouco mais alta que a viewport nunca rola o
+     suficiente para o rodapé sticky sair de cima dos últimos alunos. */
+  margin-bottom: calc(var(--alvo-toque-minimo) * 2);
+}
+
+.cartao-aluno {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.cartao-aluno__principal {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: calc(var(--alvo-toque-minimo) + var(--space-4));
+  padding: var(--space-1) var(--space-2);
+  margin: 0;
+  border: 0;
+  border-radius: var(--radius-m);
+  background: transparent;
+  color: var(--ink-100);
+  text-align: left;
+}
+
+.cartao-aluno__alternar {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.cartao-aluno__alternar:hover {
+  background: var(--surface-300);
+}
+
+.cartao-aluno__numero {
+  flex: none;
+  min-width: 2ch;
+  color: var(--ink-200);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--fonte-corpo-forte-peso);
+  text-align: right;
+}
+
+.cartao-aluno__texto {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cartao-aluno__nome {
+  font-weight: var(--fonte-corpo-forte-peso);
+  overflow-wrap: break-word;
+}
+
+.cartao-aluno .celula-estado {
+  flex: none;
+  min-width: calc(var(--alvo-toque-minimo) + var(--space-2));
+}
+
+.cartao-aluno__motivo,
+.cartao-aluno__nao-salvo {
+  margin: 0;
+  padding: 0 var(--space-2);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  overflow-wrap: anywhere;
+}
+
+.cartao-aluno__nao-salvo {
+  color: var(--estado-nao-atingido-texto);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Justificar fica na linha do cartão (cartão baixo: menos rolagem com 30 alunos);
+   motivo, aviso e formulário ocupam a linha inteira abaixo. */
+.cartao-aluno > * {
+  grid-column: 1 / -1;
+}
+
+.cartao-aluno > .cartao-aluno__principal {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.cartao-aluno > .cartao-aluno__justificar {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 0 var(--space-3);
+}
+
+/* Celular: o nome precisa da largura toda; Justificar desce para baixo dele. */
+@media (max-width: 479.98px) {
+  .cartao-aluno > .cartao-aluno__justificar {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    justify-self: start;
+  }
+}
+
+.cartao-aluno__justificativa {
+  padding: var(--space-2);
+  border-top: 1px solid var(--border-100);
+}
+
+/* ---------- Rodapé fixo ---------- */
+
+.chamada__rodape {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+}
+
+.chamada__totais {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+
+.chamada__totais div {
+  display: flex;
+  gap: var(--space-2);
+  align-items: baseline;
+}
+
+.chamada__totais dt {
+  color: var(--ink-200);
+}
+
+.chamada__totais dd {
+  margin: 0;
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Com a justificativa aberta, o rodapé não cobre o formulário. */
+.chamada__rodape--solto {
+  position: static;
+}
+
+/* Rodapé só fixo com altura de sobra (tablet deitado e zoom de 200% rolam com a página). */
+@media (max-height: 500px) {
+  .chamada__rodape {
+    position: static;
+  }
+}
+
+/* ---------- Grade mensal ---------- */
+
+.grade-mensal__filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+.grade-mensal__filtros .campo {
+  flex: 0 1 14rem;
+}
+
+.grade-mensal .tabela th,
+.grade-mensal .tabela td {
+  padding: 0 var(--space-1);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Primeira coluna fixa na rolagem horizontal. */
+.grade-mensal .tabela .grade-mensal__aluno {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 12rem;
+  max-width: 16rem;
+  padding: var(--space-1) var(--space-3);
+  text-align: left;
+  white-space: normal;
+  background: var(--surface-200);
+  border-right: 1px solid var(--border-100);
+}
+
+.grade-mensal__cabecalho-aula {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  font-weight: var(--fonte-micro-peso);
+}
+
+.grade-mensal__dia {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.grade-mensal .tabela .grade-mensal__total {
+  padding: 0 var(--space-2);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--fonte-corpo-forte-peso);
+  border-left: 1px solid var(--border-100);
+}
+
+.grade-mensal tfoot th,
+.grade-mensal tfoot td {
+  border-top: 1px solid var(--border-200);
+  font-variant-numeric: tabular-nums;
+}
+
+.grade-mensal__inativo {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+}

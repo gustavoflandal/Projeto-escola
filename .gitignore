@@ -1,0 +1,50 @@
+# --- Dados reais de alunos (LGPD) — nunca versionar ---
+# A planilha de origem contém nomes e dados de menores. Ver docs/produto/decisoes-pendentes.md (D-11).
+*.xlsx
+*.xls
+carga*.json
+inconsistencias*.md
+conferencia*.md
+!docs/**/modelo*.xlsx
+!ferramentas/extrator/testdata/carga-anon.json
+
+# --- Anexos e dados locais ---
+/dados/
+/anexos/
+
+# --- Segredos ---
+.env
+.env.*
+!.env.exemplo
+
+# --- Go ---
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+coverage*.html
+
+# --- Node / web ---
+node_modules/
+web/dist/
+web/coverage/
+playwright-report/
+test-results/
+
+# --- Editores e sistema ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Claude Code (local) ---
+.claude/settings.local.json
+
+# Saída de relatório dos testes do frontend
+web/.vitest/
+
+# Áreas de trabalho isoladas (git worktree) e registros de execução de planos
+.worktrees/
+.superpowers/

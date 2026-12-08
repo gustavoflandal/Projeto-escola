@@ -1,0 +1,22 @@
+{
+  "alunos": [],
+  "anoLetivo": 2026,
+  "criterioUsado": "cadastrados",
+  "perfil": {
+    "ajusteNotaFinal": "desligado",
+    "baseAprovacao": "exibida",
+    "conceitos": [],
+    "escala": {
+      "casasDecimais": 1,
+      "maxima": 10,
+      "minima": 0
+    },
+    "expressao": "numero",
+    "frequenciaMinima": 75,
+    "mediaFinal": "simples",
+    "notaAprovacao": 6,
+    "quantidadePeriodos": 4,
+    "versao": 1
+  },
+  "turmaId": "11765a9e-47d4-4934-ac6d-df3fb528efca"
+}

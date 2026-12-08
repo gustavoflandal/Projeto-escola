@@ -1,0 +1,346 @@
+/* Galeria de anexos (M4). Somente tokens — sem valores literais de cor ou espaçamento. */
+
+/* ---------- Cabeçalho e controles ---------- */
+
+.galeria {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.galeria__cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.galeria__titulo {
+  font-family: var(--fonte-titulo-p-familia);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+  color: var(--ink-100);
+  margin: 0;
+}
+
+/* ---------- Área de drop e grade ---------- */
+
+.galeria__area {
+  border: 1px dashed var(--border-200);
+  border-radius: var(--radius-m);
+  padding: var(--space-3);
+  background: var(--surface-100);
+  transition: border-color var(--duracao-curta) ease, background var(--duracao-curta) ease;
+}
+
+.galeria__area--arrastando {
+  border-color: var(--brand-100);
+  background: var(--surface-brand);
+}
+
+.galeria__grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .galeria__grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .galeria__grade {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Card de cada anexo ---------- */
+
+.galeria__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  overflow: hidden;
+}
+
+.galeria__miniatura-btn {
+  all: unset;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--surface-300);
+  min-height: var(--alvo-toque-minimo);
+}
+
+.galeria__miniatura-btn:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.galeria__miniatura-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.galeria__icone-doc {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-300);
+  background: var(--surface-300);
+}
+
+.galeria__icone-doc svg {
+  width: 48px;
+  height: 48px;
+}
+
+.galeria__meta {
+  padding: var(--space-2) var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.galeria__nome {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.galeria__nome--link {
+  all: unset;
+  cursor: pointer;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--brand-100);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: underline;
+}
+
+.galeria__nome--link:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.galeria__data {
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  color: var(--ink-300);
+}
+
+.galeria__acoes {
+  padding: 0 var(--space-3) var(--space-2);
+}
+
+/* ---------- Botão de upload ---------- */
+
+.galeria__upload-area {
+  margin-top: var(--space-3);
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.galeria__input-arquivo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* ---------- Barra de progresso ---------- */
+
+.galeria__uploads {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.galeria__upload-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.galeria__progresso {
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-pilula);
+  background: var(--surface-300);
+  overflow: hidden;
+}
+
+.galeria__progresso-barra {
+  height: 100%;
+  background: var(--brand-100);
+  border-radius: var(--radius-pilula);
+  transition: width var(--duracao-curta) linear;
+}
+
+.galeria__upload-label {
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  color: var(--ink-200);
+}
+
+/* ---------- Estados especiais ---------- */
+
+.galeria__vazio {
+  padding: var(--space-4);
+  text-align: center;
+  color: var(--ink-300);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* ---------- Lightbox (dialog nativo) ---------- */
+
+.galeria-lightbox {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100dvh;
+  overflow: hidden;
+}
+
+.galeria-lightbox::backdrop {
+  background: var(--veu-forte);
+}
+
+.galeria-lightbox__conteudo {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  pointer-events: none;
+}
+
+.galeria-lightbox__imagem {
+  max-width: 90vw;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: var(--radius-m);
+  pointer-events: all;
+}
+
+.galeria-lightbox__rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  pointer-events: all;
+}
+
+.galeria-lightbox__nome {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--sobre-veu-texto);
+}
+
+.galeria-lightbox__autor {
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  color: var(--sobre-veu-texto-suave);
+}
+
+.galeria-lightbox__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  pointer-events: all;
+}
+
+.galeria-lightbox__fechar,
+.galeria-lightbox__btn-nav {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  border: none;
+  border-radius: var(--radius-m);
+  background: var(--sobre-veu-controle);
+  color: var(--sobre-veu-texto);
+  cursor: pointer;
+  font-size: var(--fonte-titulo-m-tamanho);
+  line-height: 1;
+}
+
+.galeria-lightbox__fechar {
+  position: fixed;
+  top: var(--space-4);
+  right: var(--space-4);
+}
+
+.galeria-lightbox__fechar:focus-visible,
+.galeria-lightbox__btn-nav:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.galeria-lightbox__btn-nav {
+  position: static;
+  padding: 0 var(--space-3);
+}
+
+.galeria-lightbox__doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  min-height: var(--alvo-toque-minimo);
+  border: 1px solid var(--sobre-veu-borda);
+  border-radius: var(--radius-m);
+  background: var(--sobre-veu-controle);
+  color: var(--sobre-veu-texto);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  text-decoration: none;
+  pointer-events: all;
+}
+
+.galeria-lightbox__doc-link:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+/* Fundo clicável para fechar o lightbox */
+.galeria-lightbox__fundo {
+  position: fixed;
+  inset: 0;
+  cursor: pointer;
+}

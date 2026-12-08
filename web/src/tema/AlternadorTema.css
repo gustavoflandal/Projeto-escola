@@ -1,0 +1,78 @@
+.alternador-tema {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.alternador-tema__legenda {
+  float: left;
+  padding: 0;
+  margin-right: var(--space-2);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+}
+
+/* Sem overflow: hidden, para o anel de foco externo (2 px + 2 px) não ser cortado.
+   O arredondamento fica nos spans das pontas. */
+.alternador-tema__opcoes {
+  display: inline-flex;
+}
+
+.alternador-tema__opcao {
+  position: relative;
+  display: inline-flex;
+}
+
+.alternador-tema__opcao input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.alternador-tema__opcao span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--alvo-toque-minimo);
+  min-width: var(--alvo-toque-minimo);
+  padding: 0 var(--space-3);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+  background: var(--surface-200);
+  border: 1px solid var(--border-controle);
+}
+
+.alternador-tema__opcao + .alternador-tema__opcao span {
+  border-left: 0;
+}
+
+.alternador-tema__opcao:first-child span {
+  border-radius: var(--radius-m) 0 0 var(--radius-m);
+}
+
+.alternador-tema__opcao:last-child span {
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+}
+
+/* O estado escolhido não depende só da cor: sublinhado espesso. */
+.alternador-tema__opcao input:checked + span {
+  background: var(--surface-brand);
+  color: var(--brand-200);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: var(--space-1);
+}
+
+.alternador-tema__opcao input:focus-visible + span {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}

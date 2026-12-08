@@ -1,0 +1,381 @@
+/* Base do Alcance. Somente tokens (tokens.css); nenhuma cor solta aqui. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Elemento com [hidden] some mesmo quando uma classe define display. */
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--surface-100);
+  color: var(--ink-100);
+  font-family: var(--fonte-corpo-familia);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  font-weight: var(--fonte-corpo-peso);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+strong,
+b {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Números alinham em coluna: vale para qualquer valor numérico da interface. */
+.numero {
+  font-variant-numeric: tabular-nums;
+}
+
+/* h1 de página (M23, B6): display-m, para dar o contraste que titulo-g não dava. */
+h1 {
+  font-size: var(--fonte-display-m-tamanho);
+  line-height: var(--fonte-display-m-entrelinha);
+  font-weight: var(--fonte-display-m-peso);
+}
+
+h2 {
+  font-size: var(--fonte-titulo-m-tamanho);
+  line-height: var(--fonte-titulo-m-entrelinha);
+  font-weight: var(--fonte-titulo-m-peso);
+  color: var(--brand-200);
+}
+
+h3 {
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+code,
+kbd,
+.identificador {
+  font-family: var(--fonte-codigo-familia);
+  font-size: var(--fonte-codigo-tamanho);
+  line-height: var(--fonte-codigo-entrelinha);
+}
+
+a {
+  color: var(--brand-100);
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--brand-200);
+  text-decoration-thickness: 2px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+/* Foco sempre visível: 2 px + 2 px de folga, token "foco". */
+:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Corpo a 16 px no tablet (M23, T12): reaproveita o tamanho do token titulo-p (mesma
+   entrelinha de 22 px do corpo), sem criar token novo. Resolve a pendência registrada
+   em docs/design/README.md. */
+@media (max-width: 1023.98px) {
+  body {
+    font-size: var(--fonte-titulo-p-tamanho);
+  }
+}
+
+/* Movimento reduzido: nenhuma transição ou animação (WCAG 2.3.3). O painel de ajuda continua
+   abrindo e fechando, só sem deslizar. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Utilitários ---------- */
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Botões ---------- */
+
+/* Anatomia única: 44 px de altura mínima, 8 px de raio, texto em corpo-forte.
+   Variantes: --primario (ação principal, uma por tela), --secundario, --perigo (só no
+   "Confirmar" de ação destrutiva), --link (texto). Inativo: aria-disabled ou disabled. */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+  min-width: var(--alvo-toque-minimo);
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-m);
+  border: 1px solid transparent;
+  font-size: var(--fonte-corpo-forte-tamanho);
+  line-height: var(--fonte-corpo-forte-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  cursor: pointer;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--duracao-curta) ease,
+    border-color var(--duracao-curta) ease,
+    color var(--duracao-curta) ease;
+}
+
+/* Inativo (ex.: enviando): aria-disabled, sem o atributo disabled, para não sair da ordem de Tab.
+   O texto continua legível (ink-200 sobre surface-300 passa de 4,5:1). */
+.botao[aria-disabled='true'],
+.botao:disabled {
+  cursor: not-allowed;
+  background: var(--surface-300);
+  color: var(--ink-200);
+  border-color: var(--border-controle);
+  text-decoration: none;
+}
+
+.botao--primario {
+  background: var(--brand-100);
+  color: var(--ink-invertido);
+}
+
+.botao--primario:hover:not(:disabled):not([aria-disabled='true']) {
+  background: var(--brand-200);
+  color: var(--ink-invertido);
+}
+
+.botao--primario:active:not(:disabled):not([aria-disabled='true']) {
+  background: var(--brand-200);
+}
+
+.botao--secundario {
+  background: var(--surface-200);
+  color: var(--ink-100);
+  border-color: var(--border-controle);
+}
+
+.botao--secundario:hover:not(:disabled):not([aria-disabled='true']) {
+  background: var(--surface-300);
+}
+
+.botao--secundario:active:not(:disabled):not([aria-disabled='true']) {
+  background: var(--surface-brand);
+  border-color: var(--brand-100);
+}
+
+.botao--bloco {
+  width: 100%;
+}
+
+/* ---------- Campos de formulário ---------- */
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.campo__rotulo {
+  font-size: var(--fonte-corpo-forte-tamanho);
+  line-height: var(--fonte-corpo-forte-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.campo__ajuda {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+}
+
+.campo__erro {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--alerta-critico);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Todos os campos de uma linha: 44 px, borda de controle (ADR-0012) e fonte de 16 px, que evita
+   o zoom automático do Safari no tablet ao focar. */
+input[type='email'],
+input[type='password'],
+input[type='text'],
+input[type='search'],
+input[type='number'],
+input[type='url'],
+input[type='date'],
+input[type='time'],
+input[type='tel'],
+select,
+textarea {
+  min-height: var(--alvo-toque-minimo);
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  color: var(--ink-100);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  transition: border-color var(--duracao-curta) ease;
+}
+
+textarea {
+  padding: var(--space-2) var(--space-3);
+  min-height: calc(var(--alvo-toque-minimo) * 2);
+  resize: vertical;
+}
+
+input:hover:not(:disabled):not([aria-invalid='true']),
+select:hover:not(:disabled):not([aria-invalid='true']),
+textarea:hover:not(:disabled):not([aria-invalid='true']) {
+  border-color: var(--ink-200);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--ink-300);
+}
+
+/* Erro: borda crítica de 2 px (1 px + anel interno), além da mensagem escrita e do aria-invalid. */
+input[aria-invalid='true'],
+select[aria-invalid='true'],
+textarea[aria-invalid='true'] {
+  border-color: var(--alerta-critico);
+  box-shadow: inset 0 0 0 1px var(--alerta-critico);
+}
+
+select:disabled,
+input:disabled,
+textarea:disabled {
+  background: var(--surface-300);
+  color: var(--ink-200);
+  cursor: not-allowed;
+}
+
+select {
+  cursor: pointer;
+}
+
+/* ---------- Avisos ---------- */
+
+/* O aviso sempre traz texto que diz o que aconteceu; a cor da borda só reforça.
+   Variantes: --erro, --atencao, --sucesso, --info. */
+.aviso {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-m);
+  border: 1px solid var(--border-100);
+  background: var(--surface-200);
+}
+
+.aviso--erro {
+  border-color: var(--alerta-critico);
+  background: color-mix(
+    in srgb,
+    var(--alerta-critico) var(--estado-opacidade-fundo),
+    var(--surface-200)
+  );
+}
+
+.aviso--atencao {
+  border-color: var(--alerta-atencao);
+  background: color-mix(
+    in srgb,
+    var(--alerta-atencao) var(--estado-opacidade-fundo),
+    var(--surface-200)
+  );
+}
+
+.aviso--sucesso {
+  border-color: var(--estado-atingido);
+  background: color-mix(
+    in srgb,
+    var(--estado-atingido) var(--estado-opacidade-fundo),
+    var(--surface-200)
+  );
+}
+
+.aviso--info {
+  border-color: var(--brand-100);
+  background: var(--surface-brand);
+}
+
+/* ---------- Página de conteúdo ---------- */
+
+.conteudo {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1023.98px) {
+  .conteudo {
+    padding: var(--space-4);
+  }
+}
+
+@media (min-width: 1280px) {
+  .conteudo {
+    padding-block: var(--space-6);
+    gap: var(--space-6);
+  }
+}

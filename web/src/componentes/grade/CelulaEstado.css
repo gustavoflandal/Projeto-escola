@@ -1,0 +1,110 @@
+/* Área de toque: o elemento tem no mínimo 44 × 44 px; o desenho fica 4 px para dentro. */
+.celula-estado {
+  --celula-cor: var(--estado-nao-avaliado-texto);
+  --celula-fundo: var(--surface-300);
+
+  display: inline-flex;
+  align-items: stretch;
+  justify-content: stretch;
+  box-sizing: border-box;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-1);
+  margin: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: var(--celula-cor);
+  vertical-align: middle;
+}
+
+button.celula-estado {
+  cursor: pointer;
+  border-radius: var(--radius-m);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* M23, T9: a célula é o elemento assinatura do "diário, não o painel" — raio 8 (não 4) e letra
+   maior e mais pesada que o resto da grade, ainda tingida pelo token do estado. */
+.celula-estado__desenho {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-m);
+  background: var(--celula-fundo);
+  color: var(--celula-cor);
+  font-family: var(--fonte-celula-familia);
+  font-size: var(--fonte-nota-tamanho);
+  line-height: var(--fonte-nota-entrelinha);
+  font-weight: 700;
+  letter-spacing: 0;
+  user-select: none;
+}
+
+button.celula-estado:hover .celula-estado__desenho {
+  outline: 1px solid var(--border-200);
+}
+
+button.celula-estado:active .celula-estado__desenho {
+  outline: 1px solid var(--celula-cor);
+}
+
+.celula-estado--atingido {
+  --celula-cor: var(--estado-atingido-texto);
+  --celula-fundo: color-mix(in srgb, var(--estado-atingido) var(--estado-opacidade-fundo), transparent);
+}
+
+.celula-estado--nao-atingido {
+  --celula-cor: var(--estado-nao-atingido-texto);
+  --celula-fundo: color-mix(in srgb, var(--estado-nao-atingido) var(--estado-opacidade-fundo), transparent);
+}
+
+/* NAV: neutro, ausência de dado. Texto em tom que atinge 4,5:1 (ADR-0011). */
+.celula-estado--nao-avaliado {
+  --celula-cor: var(--estado-nao-avaliado-texto);
+  --celula-fundo: var(--surface-300);
+}
+
+.celula-estado--presente {
+  --celula-cor: var(--estado-presente-texto);
+  --celula-fundo: color-mix(in srgb, var(--estado-presente) var(--estado-opacidade-fundo), transparent);
+}
+
+.celula-estado--falta {
+  --celula-cor: var(--estado-falta-texto);
+  --celula-fundo: color-mix(in srgb, var(--estado-falta) var(--estado-opacidade-fundo), transparent);
+}
+
+.celula-estado--falta-justificada {
+  --celula-cor: var(--estado-falta-justificada-texto);
+  --celula-fundo: color-mix(in srgb, var(--estado-falta-justificada) var(--estado-opacidade-fundo), transparent);
+}
+
+/* Chamada sem lançamento: surface-300 com traço diagonal e "—". */
+.celula-estado--sem-lancamento {
+  --celula-cor: var(--estado-nao-avaliado-texto);
+  --celula-fundo: var(--surface-300);
+}
+
+.celula-estado--sem-lancamento .celula-estado__desenho::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 150%;
+  height: 1px;
+  background: var(--border-200);
+  transform: translate(-50%, -50%) rotate(-45deg);
+  z-index: -1;
+}
+
+@media (forced-colors: active) {
+  .celula-estado__desenho {
+    border: 1px solid CanvasText;
+  }
+}

@@ -1,0 +1,87 @@
+/* Cobertura por disciplina — G6 (M5). Somente tokens. */
+
+.cobertura {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.cobertura__titulo {
+  font-size: var(--fonte-titulo-p-tamanho);
+  font-weight: var(--fonte-titulo-p-peso);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  margin: 0;
+  color: var(--ink-100);
+}
+
+.cobertura__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cobertura__item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.cobertura__rotulo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.cobertura__nome {
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.cobertura__percentual {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+  flex-shrink: 0;
+}
+
+.cobertura__trilha {
+  height: var(--space-3);
+  background: var(--surface-300);
+  border-radius: var(--radius-pilula);
+  overflow: hidden;
+}
+
+.cobertura__barra {
+  height: 100%;
+  border-radius: var(--radius-pilula);
+  transition: width var(--duracao-media);
+  min-width: 0;
+}
+
+.cobertura__barra--baixa {
+  background: var(--alerta-critico);
+}
+
+.cobertura__barra--media {
+  background: var(--alerta-atencao);
+}
+
+.cobertura__barra--alta {
+  background: var(--estado-atingido);
+}
+
+.cobertura__barra--nula {
+  background: var(--dado-neutro);
+}
+
+.cobertura__detalhe {
+  font-size: var(--fonte-micro-tamanho);
+  color: var(--ink-300);
+  margin: 0;
+}

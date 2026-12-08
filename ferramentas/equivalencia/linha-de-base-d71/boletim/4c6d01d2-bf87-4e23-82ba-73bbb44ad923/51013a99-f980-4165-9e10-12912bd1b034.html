@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boletim Escolar — 2026 — Caio Henrique Paz</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11pt;
+      color: #000;
+      background: #fff;
+      padding: 1.5cm;
+    }
+
+    .cabecalho {
+      text-align: center;
+      margin-bottom: 1em;
+      border-bottom: 2px solid #000;
+      padding-bottom: 0.5em;
+    }
+    .cabecalho h1 {
+      font-size: 14pt;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .cabecalho .subtitulo {
+      font-size: 10pt;
+      margin-top: 0.25em;
+    }
+    .cabecalho .confidencial {
+      font-size: 9pt;
+      font-weight: bold;
+      color: #c00;
+      margin-top: 0.25em;
+    }
+
+    .dados-aluno {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.25em 1em;
+      margin: 0.75em 0;
+      font-size: 10pt;
+    }
+    .dados-aluno span { font-weight: bold; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75em 0;
+      font-size: 9.5pt;
+    }
+    th, td {
+      border: 1px solid #888;
+      padding: 4px 6px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    th {
+      background: #e8e8e8;
+      font-weight: bold;
+    }
+    td.nome-disciplina {
+      text-align: left;
+      font-weight: normal;
+    }
+    td.area {
+      text-align: left;
+      font-style: italic;
+      background: #f4f4f4;
+      font-size: 9pt;
+    }
+    tr.area-row td {
+      background: #f4f4f4;
+      font-style: italic;
+    }
+
+    .rodape {
+      margin-top: 1.5em;
+      border-top: 1px solid #888;
+      padding-top: 0.75em;
+      font-size: 9.5pt;
+    }
+    .rodape .resultado-final {
+      font-size: 11pt;
+      font-weight: bold;
+      margin: 0.5em 0;
+    }
+    .rodape .assinatura {
+      margin-top: 2em;
+      display: flex;
+      justify-content: space-between;
+    }
+    .rodape .assinatura .linha {
+      border-top: 1px solid #000;
+      width: 40%;
+      text-align: center;
+      font-size: 9pt;
+      padding-top: 4px;
+    }
+    .rodape .marca-conf {
+      font-size: 8pt;
+      color: #555;
+      margin-top: 1em;
+      border-top: 1px solid #ccc;
+      padding-top: 0.5em;
+    }
+
+    .sem-impressao {
+      display: block;
+    }
+
+    @media print {
+      body { font-size: 10pt; padding: 0; margin: 0; }
+      .sem-impressao { display: none; }
+      page-break-after: always;
+    }
+  </style>
+</head>
+<body>
+
+<div class="cabecalho">
+  <h1>Escola Municipal Horizonte (demonstração)</h1>
+  <div class="subtitulo">Rua das Acácias, 100</div>
+  <div class="subtitulo">BOLETIM ESCOLAR — ANO LETIVO 2026</div>
+  <div class="confidencial">DOCUMENTO CONFIDENCIAL — USO RESTRITO À FAMÍLIA E À ESCOLA</div>
+</div>
+
+<div class="dados-aluno">
+  <div>Turma: <span>7ºA</span></div>
+  <div>Chamada nº: <span>4</span></div>
+  <div>Aluno(a): <span>Caio Henrique Paz</span></div>
+  <div>Data de Nascimento: <span>2013-04-04</span></div>
+  
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:28%; text-align:left;">Disciplina</th>
+      <th>1º Bim</th>
+      <th>2º Bim</th>
+      <th>3º Bim</th>
+      <th>4º Bim</th>
+      <th>Média Anual</th>
+      <th>Faltas</th>
+      <th>Situação</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <td class="nome-disciplina">Língua Portuguesa</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Língua Inglesa</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Educação Física</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Arte</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Matemática</td>
+      
+      <td>7.5</td>
+      
+      <td>10.0</td>
+      
+      <td>10.0</td>
+      
+      <td>5.0</td>
+      
+      <td>8.1</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">História</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Geografia</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+    <tr>
+      <td class="nome-disciplina">Ciências</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      
+      <td>—</td>
+      <td>5</td>
+      <td>Em curso</td>
+    </tr>
+    
+  </tbody>
+</table>
+
+<div class="rodape">
+  <div>
+    <strong>Frequência anual:</strong>
+    97.0%
+    — Faltas: 5
+    
+  </div>
+  <div class="resultado-final">
+    Resultado Final: Em curso
+  </div>
+  <div class="assinatura">
+    <div class="linha">Assinatura do(a) Responsável</div>
+    <div class="linha">Assinatura do(a) Coordenador(a)</div>
+  </div>
+  <div class="marca-conf">
+    DOCUMENTO CONFIDENCIAL — USO RESTRITO À FAMÍLIA E À ESCOLA —
+    Exportação registrada em <CARIMBO>.
+  </div>
+</div>
+
+</body>
+</html>

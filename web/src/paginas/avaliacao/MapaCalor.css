@@ -1,0 +1,172 @@
+/* Mapa de calor G3 (M5). Somente tokens. */
+
+.mapa-calor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.mapa-calor__cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.mapa-calor__titulo {
+  font-size: var(--fonte-titulo-p-tamanho);
+  font-weight: var(--fonte-titulo-p-peso);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  margin: 0;
+  color: var(--ink-100);
+}
+
+.mapa-calor__legenda {
+  font-size: var(--fonte-pequeno-tamanho);
+  margin: 0;
+}
+
+.mapa-calor__wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+}
+
+.mapa-calor__tabela {
+  border-collapse: collapse;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  background: var(--surface-200);
+  width: 100%;
+}
+
+/* ---- Cabeçalhos ---- */
+
+.mapa-calor__th-objetivo {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--surface-200);
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border-100);
+  border-right: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  min-width: 12rem;
+  max-width: 18rem;
+}
+
+.mapa-calor__th-aluno {
+  position: relative;
+  text-align: center;
+  padding: var(--space-2) var(--space-2);
+  border-bottom: 2px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+  white-space: nowrap;
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  min-width: 2.75rem;
+  height: 9rem;
+  vertical-align: bottom;
+  cursor: default;
+}
+
+/* Tooltip CSS: nome completo horizontal ao passar o mouse */
+.mapa-calor__th-aluno::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  /* O th está rotacionado 180°, então bottom visual = top no DOM */
+  top: calc(100% + var(--space-1));
+  left: 50%;
+  transform: translateX(-50%) rotate(180deg);
+  background: var(--ink-100);
+  color: var(--ink-invertido);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-peso);
+  writing-mode: horizontal-tb;
+  white-space: nowrap;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-m);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--duracao-curta);
+  z-index: 20;
+}
+
+.mapa-calor__th-aluno:hover::after,
+.mapa-calor__th-aluno:focus::after {
+  opacity: 1;
+}
+
+/* ---- Objetivos ---- */
+
+.mapa-calor__th-objetivo-linha {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface-200);
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  border-right: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+  max-width: 18rem;
+  vertical-align: middle;
+}
+
+.mapa-calor__ref {
+  display: inline-block;
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-300);
+  margin-right: var(--space-2);
+  vertical-align: middle;
+}
+
+.mapa-calor__desc {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 16rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* ---- Células ---- */
+
+.mapa-calor__celula {
+  text-align: center;
+  padding: 0;
+  border-bottom: 1px solid var(--border-100);
+  border-left: 1px solid var(--border-100);
+  min-width: 2.75rem;
+  min-height: var(--alvo-toque-minimo);
+  /* Garante alvo de toque >= 44px */
+  height: var(--alvo-toque-minimo);
+  vertical-align: middle;
+  transition: background-color var(--duracao-curta);
+}
+
+.mapa-calor__letra {
+  display: block;
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-celula-peso);
+  color: var(--ink-100);
+  line-height: 1;
+}
+
+.mapa-calor__letra--nav {
+  color: var(--ink-300);
+}
+
+.mapa-calor__taxa {
+  display: block;
+  font-size: var(--fonte-micro-tamanho);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-200);
+  line-height: 1;
+  margin-top: var(--space-1);
+}

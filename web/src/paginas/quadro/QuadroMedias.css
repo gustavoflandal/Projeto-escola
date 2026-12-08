@@ -1,0 +1,315 @@
+/* Quadro de médias (M5). Somente tokens. */
+
+.quadro__wrapper {
+  position: relative; /* contém o texto só para leitor de tela das células */
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  /* Largura das colunas fixas à direita ("Resultado", 9rem, e "Ações", 6rem): o que rola para
+     dentro da vista (o detalhe do ajuste) para antes delas, e não por baixo. */
+  scroll-padding-inline-end: 15rem;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  /* Margem negativa para o wrapper não quebrá-lo com a borda da página */
+  margin-inline: calc(-1 * var(--space-1));
+}
+
+.quadro__tabela {
+  /* Larguras exatas das colunas fixas à direita; o `right` de cada uma sai destas mesmas medidas. */
+  --quadro-larg-acoes: 6rem;
+  --quadro-larg-resultado: 9rem;
+  --quadro-larg-frequencia: 6rem;
+  border-collapse: collapse;
+  width: 100%;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  background: var(--surface-200);
+}
+
+/* ---- Cabeçalhos ---- */
+
+.quadro__th-aluno,
+.quadro__th-aluno-sub {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--surface-200);
+  min-width: 12rem;
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border-100);
+  border-right: 2px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+}
+
+.quadro__th-disciplina {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  border-left: 2px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+  /* B9: nome da disciplina por extenso ("Língua Inglesa") não pode truncar — quebra em
+     vez de nowrap, com largura mínima para caber o nome em até duas linhas. */
+  min-width: 8rem;
+  background: var(--surface-300);
+}
+
+.quadro__th-periodo,
+.quadro__th-media {
+  text-align: right;
+  padding: var(--space-2);
+  border-bottom: 2px solid var(--border-100);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-200);
+  min-width: 3.5rem;
+}
+
+.quadro__th-periodo--inicio {
+  border-left: 2px solid var(--border-100);
+}
+
+.quadro__celula-nota--inicio {
+  border-left: 2px solid var(--border-100);
+}
+
+.quadro__th-media {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.quadro__th-resultado {
+  position: sticky;
+  right: var(--quadro-larg-acoes);
+  z-index: 2;
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+  white-space: nowrap;
+  background: var(--surface-200);
+  box-sizing: border-box;
+  width: var(--quadro-larg-resultado);
+  min-width: var(--quadro-larg-resultado);
+  max-width: var(--quadro-larg-resultado);
+  box-shadow: inset 2px 0 0 var(--border-100); /* linha divisória fora da largura */
+}
+
+.quadro__th-frequencia {
+  position: sticky;
+  right: calc(var(--quadro-larg-acoes) + var(--quadro-larg-resultado));
+  z-index: 2;
+  background: var(--surface-200);
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+  white-space: nowrap;
+  box-sizing: border-box;
+  width: var(--quadro-larg-frequencia);
+  min-width: var(--quadro-larg-frequencia);
+  max-width: var(--quadro-larg-frequencia);
+  box-shadow: inset 2px 0 0 var(--border-100); /* linha divisória fora da largura */
+}
+
+.quadro__th-acoes {
+  position: sticky;
+  right: 0;
+  z-index: 2;
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--border-100);
+  background: var(--surface-200);
+  box-sizing: border-box;
+  width: var(--quadro-larg-acoes);
+  min-width: var(--quadro-larg-acoes);
+  max-width: var(--quadro-larg-acoes);
+}
+
+/* Aliases para sub-linha */
+.quadro__th-resultado-sub,
+.quadro__th-acoes-sub {
+  display: none;
+}
+
+/* ---- Linhas ---- */
+
+.quadro__linha:hover {
+  background: var(--surface-300);
+}
+
+.quadro__linha:hover .quadro__nome-aluno {
+  background: var(--surface-300);
+}
+
+/* ---- Coluna de aluno (sticky) ---- */
+
+.quadro__nome-aluno {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--surface-200);
+  padding: var(--space-2) var(--space-3);
+  border-right: 2px solid var(--border-100);
+  border-bottom: 1px solid var(--border-100);
+  text-align: left;
+  font-weight: var(--fonte-corpo-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+  vertical-align: middle;
+}
+
+.quadro__numero-aluno {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  margin-right: var(--space-2);
+  border-radius: var(--radius-pilula);
+  background: var(--surface-300);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-200);
+}
+
+/* ---- Células de nota ---- */
+
+.quadro__celula-nota {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-celula-peso);
+  min-width: 3.5rem;
+}
+
+.quadro__celula-media {
+  border-left: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.quadro__celula-frequencia {
+  position: sticky;
+  right: calc(var(--quadro-larg-acoes) + var(--quadro-larg-resultado));
+  z-index: 1;
+  background: var(--surface-200);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  box-sizing: border-box;
+  width: var(--quadro-larg-frequencia);
+  min-width: var(--quadro-larg-frequencia);
+  max-width: var(--quadro-larg-frequencia);
+  box-shadow: inset 2px 0 0 var(--border-100); /* linha divisória fora da largura */
+}
+
+.quadro__nota--nula {
+  color: var(--ink-300);
+}
+
+/* ---- Badge de resultado ---- */
+
+.quadro__celula-resultado {
+  position: sticky;
+  right: var(--quadro-larg-acoes);
+  z-index: 1;
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  background: var(--surface-200);
+  box-sizing: border-box;
+  width: var(--quadro-larg-resultado);
+  min-width: var(--quadro-larg-resultado);
+  max-width: var(--quadro-larg-resultado);
+  box-shadow: inset 2px 0 0 var(--border-100); /* linha divisória fora da largura */
+}
+
+.quadro__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pilula);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  white-space: nowrap;
+}
+
+.quadro__badge--aprovado {
+  background: color-mix(in srgb, var(--estado-atingido) var(--estado-opacidade-fundo), transparent);
+  color: var(--estado-atingido-texto);
+}
+
+.quadro__badge--reprovado {
+  background: color-mix(in srgb, var(--estado-falta) var(--estado-opacidade-fundo), transparent);
+  color: var(--estado-falta-texto);
+}
+
+.quadro__badge--em-curso {
+  background: var(--surface-300);
+  color: var(--ink-200);
+}
+
+.quadro__badge--sem-dados {
+  background: var(--surface-300);
+  color: var(--ink-300);
+}
+
+/* ---- Botão Boletim ---- */
+
+.quadro__celula-acoes {
+  position: sticky;
+  right: 0;
+  z-index: 1;
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  background: var(--surface-200);
+  box-sizing: border-box;
+  width: var(--quadro-larg-acoes);
+  min-width: var(--quadro-larg-acoes);
+  max-width: var(--quadro-larg-acoes);
+}
+
+.quadro__botao-boletim {
+  font-size: 1.25rem;
+}
+
+/* ---- Rodapé de paginação ---- */
+
+.quadro__paginacao {
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--border-100);
+}
+
+/* ---- Responsivo: tablet < 1024 px ---- */
+
+@media (max-width: 1023.98px) {
+  .quadro__wrapper {
+    margin-inline: calc(-1 * var(--space-4));
+  }
+}
+
+/* Tablet: colunas fixas à direita mais estreitas, para ao menos uma disciplina inteira ficar à vista. */
+@media (max-width: 1023px) {
+  .quadro__tabela {
+    --quadro-larg-acoes: 5.5rem;
+    --quadro-larg-resultado: 5.5rem;
+    --quadro-larg-frequencia: 4.5rem;
+  }
+
+  .quadro__th-resultado,
+  .quadro__celula-resultado,
+  .quadro__th-frequencia,
+  .quadro__celula-frequencia,
+  .quadro__th-acoes,
+  .quadro__celula-acoes {
+    padding-inline: var(--space-1);
+  }
+}

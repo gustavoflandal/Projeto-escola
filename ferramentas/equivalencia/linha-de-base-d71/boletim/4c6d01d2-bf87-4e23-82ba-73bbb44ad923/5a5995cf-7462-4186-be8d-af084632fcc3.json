@@ -1,0 +1,401 @@
+{
+  "abaixoFrequencia": false,
+  "abaixoNota": false,
+  "aluno": {
+    "dataNascimento": "2013-05-05",
+    "id": "5a5995cf-7462-4186-be8d-af084632fcc3",
+    "nome": "Carolina Seixas",
+    "numero": 5
+  },
+  "anoLetivo": 2026,
+  "criterioUsado": "cadastrados",
+  "disciplinas": [
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Linguagens",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Língua Portuguesa",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 1,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Linguagens",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Língua Inglesa",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 2,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Linguagens",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Educação Física",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 3,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Linguagens",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Arte",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 4,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Matemática",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+      "mediaAnual": "8.1",
+      "mediaCalculada": "8.1",
+      "nome": "Matemática",
+      "notas": [
+        "7.5",
+        "10",
+        "10",
+        "5"
+      ],
+      "ordem": 5,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Ciências Humanas",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "História",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 6,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Ciências Humanas",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Geografia",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 7,
+      "resultado": "em_curso"
+    },
+    {
+      "abaixoFrequencia": false,
+      "abaixoNota": false,
+      "ajuste": null,
+      "area": "Ciências da Natureza",
+      "conceitoFinal": "",
+      "faixasUsadas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "faltas": [
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        },
+        {
+          "justificadas": 0,
+          "total": 3
+        },
+        {
+          "justificadas": 0,
+          "total": 1
+        }
+      ],
+      "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+      "mediaAnual": null,
+      "mediaCalculada": null,
+      "nome": "Ciências",
+      "notas": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "ordem": 8,
+      "resultado": "em_curso"
+    }
+  ],
+  "escola": {
+    "endereco": "Rua das Acácias, 100",
+    "nome": "Escola Municipal Horizonte (demonstração)"
+  },
+  "faltasAnuais": 8,
+  "faltasJustificadasAnuais": 0,
+  "frequenciaAnual": "95.2",
+  "memoriaCalculo": {
+    "baseAprovacao": "exibida",
+    "conversao": {
+      "faixas": [],
+      "forma": "proporcional"
+    },
+    "criterioDenominador": "cadastrados",
+    "criterioMediaAnual": "nota_exata",
+    "escala": {
+      "casasDecimais": 1,
+      "maxima": "10",
+      "minima": "0"
+    },
+    "mediaFinal": "simples",
+    "notaAprovacao": "6",
+    "perfilVersao": 1
+  },
+  "perfil": {
+    "ajusteNotaFinal": "desligado",
+    "baseAprovacao": "exibida",
+    "conceitos": [],
+    "escala": {
+      "casasDecimais": 1,
+      "maxima": 10,
+      "minima": 0
+    },
+    "expressao": "numero",
+    "frequenciaMinima": 75,
+    "mediaFinal": "simples",
+    "notaAprovacao": 6,
+    "quantidadePeriodos": 4,
+    "versao": 1
+  },
+  "responsavelPrincipal": "",
+  "resultado": "em_curso",
+  "turma": "7ºA"
+}

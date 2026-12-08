@@ -1,0 +1,185 @@
+/* Painel de ajuda contextual — somente tokens de tema */
+
+/* Backdrop semitransparente */
+.ajuda-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--veu-leve);
+  z-index: 49;
+}
+
+.ajuda-backdrop--visivel {
+  display: block;
+}
+
+/* Painel lateral direito */
+.ajuda-painel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 380px;
+  max-width: 100vw;
+  background: var(--surface-200);
+  border-left: 1px solid var(--border-100);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition:
+    transform var(--duracao-media) ease,
+    visibility 0s linear var(--duracao-media);
+  box-shadow: var(--shadow-m);
+  /* Evita leitura pelo leitor de tela quando fechado */
+  visibility: hidden;
+}
+
+.ajuda-painel--aberto {
+  transform: translateX(0);
+  visibility: visible;
+  transition: transform var(--duracao-media) ease;
+}
+
+/* Cabeçalho do painel */
+.ajuda-painel__cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-100);
+  background: var(--surface-300);
+  flex-shrink: 0;
+}
+
+.ajuda-painel__titulo {
+  font-family: var(--fonte-titulo-p-familia);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+  color: var(--ink-100);
+}
+
+/* Botão fechar: alvo de toque mínimo 44x44 px */
+.ajuda-painel__fechar {
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fonte-titulo-m-tamanho);
+  color: var(--ink-200);
+  padding: 0 var(--space-2);
+}
+
+.ajuda-painel__fechar:hover {
+  color: var(--ink-100);
+}
+
+/* Corpo com scroll */
+.ajuda-painel__corpo {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: var(--space-4) var(--space-5);
+}
+
+/* Avisos de estado */
+.ajuda-painel__aviso {
+  font-family: var(--fonte-corpo-familia);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  color: var(--ink-200);
+  font-style: italic;
+}
+
+.ajuda-painel__aviso--erro {
+  color: var(--alerta-critico);
+}
+
+/* Conteúdo Markdown renderizado */
+.ajuda-painel__conteudo {
+  color: var(--ink-100);
+  font-family: var(--fonte-corpo-familia);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+}
+
+.ajuda-painel__conteudo h1 {
+  font-family: var(--fonte-titulo-m-familia);
+  font-size: var(--fonte-titulo-m-tamanho);
+  line-height: var(--fonte-titulo-m-entrelinha);
+  font-weight: var(--fonte-titulo-m-peso);
+  color: var(--ink-100);
+  margin: 0 0 var(--space-4);
+}
+
+.ajuda-painel__conteudo h2 {
+  font-family: var(--fonte-titulo-p-familia);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+  /* M23, B7: a cor da marca fica só no interativo; cabeçalho de seção vai a ink-200. */
+  color: var(--ink-200);
+  margin: var(--space-5) 0 var(--space-2);
+  padding-bottom: var(--space-1);
+  border-bottom: 1px solid var(--border-100);
+}
+
+.ajuda-painel__conteudo h3 {
+  font-family: var(--fonte-corpo-forte-familia);
+  font-size: var(--fonte-corpo-forte-tamanho);
+  line-height: var(--fonte-corpo-forte-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+  margin: var(--space-4) 0 var(--space-1);
+}
+
+.ajuda-painel__conteudo p {
+  margin: 0 0 var(--space-3);
+}
+
+.ajuda-painel__conteudo ul {
+  margin: 0 0 var(--space-3);
+  padding-left: var(--space-5);
+}
+
+.ajuda-painel__conteudo li {
+  margin-bottom: var(--space-1);
+}
+
+.ajuda-painel__conteudo strong {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.ajuda-painel__conteudo code {
+  font-family: var(--fonte-codigo-familia);
+  font-size: var(--fonte-codigo-tamanho);
+  line-height: var(--fonte-codigo-entrelinha);
+  font-weight: var(--fonte-codigo-peso);
+  background: var(--surface-300);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-p);
+  padding: 1px var(--space-1);
+  color: var(--brand-100);
+}
+
+/* Mobile: largura total abaixo de 600 px */
+@media (max-width: 599.98px) {
+  .ajuda-painel {
+    width: 100vw;
+    border-left: none;
+  }
+}
+
+/* Tema escuro via data-tema */
+:root[data-tema="escuro"] .ajuda-painel__conteudo code {
+  background: var(--surface-100);
+}
+
+/* Tema escuro via preferência do sistema */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) .ajuda-painel__conteudo code {
+    background: var(--surface-100);
+  }
+}

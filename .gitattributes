@@ -1,0 +1,15 @@
+# Quebra de linha Unix em todo texto: o sistema roda em contêiner Linux.
+* text=auto eol=lf
+
+# Scripts do Windows precisam de CRLF.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.xlsx binary
+*.woff2 binary

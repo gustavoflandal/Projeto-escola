@@ -1,0 +1,13 @@
+{
+  "alertas": [
+    {
+      "aluno": null,
+      "descricao": "53 dias letivos sem chamada lançada",
+      "frequencia": null,
+      "linkAcao": "/chamada?turma=4c6d01d2-bf87-4e23-82ba-73bbb44ad923",
+      "severidade": "media",
+      "tipo": "registro_em_atraso"
+    }
+  ],
+  "frequenciaEmRiscoForaDaLista": 0
+}

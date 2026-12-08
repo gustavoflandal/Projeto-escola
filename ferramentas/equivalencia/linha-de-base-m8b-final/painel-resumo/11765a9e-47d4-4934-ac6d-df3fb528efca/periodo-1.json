@@ -1,0 +1,107 @@
+{
+  "alunos": [],
+  "disciplinas": [
+    {
+      "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+      "media": null,
+      "nome": "Matemática",
+      "parcial": true
+    }
+  ],
+  "escala": {
+    "casasDecimais": 1,
+    "maxima": "10",
+    "minima": "0",
+    "notaMinima": "6"
+  },
+  "evolucao": [
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 1
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 2
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 3
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 4
+    }
+  ],
+  "frequencia": {
+    "dias": 0,
+    "faltas": 0,
+    "justificadas": 0,
+    "percentual": null,
+    "presencas": 0
+  },
+  "objetivos": {
+    "atingidos": 0,
+    "naoAtingidos": 0,
+    "naoAvaliados": 0
+  },
+  "perfil": {
+    "ajusteNotaFinal": "desligado",
+    "baseAprovacao": "exibida",
+    "conceitos": [],
+    "escala": {
+      "casasDecimais": 1,
+      "maxima": 10,
+      "minima": 0
+    },
+    "expressao": "numero",
+    "frequenciaMinima": 75,
+    "mediaFinal": "simples",
+    "notaAprovacao": 6,
+    "quantidadePeriodos": 4,
+    "versao": 1
+  },
+  "periodo": {
+    "aberto": true,
+    "id": "70f9a350-0668-40bb-bbd0-06a2d344af6a",
+    "numero": 1
+  },
+  "situacao": {
+    "aprovados": 0,
+    "emCurso": 0,
+    "reprovados": 0,
+    "semDados": 0,
+    "total": 0
+  },
+  "turma": {
+    "id": "11765a9e-47d4-4934-ac6d-df3fb528efca",
+    "nome": "5ºA"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "alertas": [
+    {
+      "descricao": "Objetivo 'Resolver situações-problema com as quatro operações.' com êxito de 45% (5/11 alunos)",
+      "linkAcao": "/avaliacao?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c&disciplina=9f57b622-a69f-4179-852f-b820fbc01364&periodo=70f9a350-0668-40bb-bbd0-06a2d344af6a",
+      "severidade": "alta",
+      "tipo": "objetivo_critico"
+    },
+    {
+      "descricao": "Objetivo 'Identificar e classificar figuras geométricas planas.' com êxito de 45% (5/11 alunos)",
+      "linkAcao": "/avaliacao?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c&disciplina=9f57b622-a69f-4179-852f-b820fbc01364&periodo=70f9a350-0668-40bb-bbd0-06a2d344af6a",
+      "severidade": "alta",
+      "tipo": "objetivo_critico"
+    },
+    {
+      "descricao": "Aluno com frequência acumulada de 79.8%",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    },
+    {
+      "descricao": "Aluno com frequência acumulada de 59.5%",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    },
+    {
+      "descricao": "Aluno com frequência acumulada de 60.7%",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    }
+  ]
+}

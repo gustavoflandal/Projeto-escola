@@ -1,0 +1,57 @@
+{
+  "alertas": [
+    {
+      "aluno": null,
+      "descricao": "Objetivo 'Resolver situações-problema com as quatro operações.' com êxito de 45% (5/11 alunos)",
+      "frequencia": null,
+      "linkAcao": "/avaliacao?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c&disciplina=9f57b622-a69f-4179-852f-b820fbc01364&periodo=70f9a350-0668-40bb-bbd0-06a2d344af6a",
+      "severidade": "alta",
+      "tipo": "objetivo_critico"
+    },
+    {
+      "aluno": null,
+      "descricao": "Objetivo 'Identificar e classificar figuras geométricas planas.' com êxito de 45% (5/11 alunos)",
+      "frequencia": null,
+      "linkAcao": "/avaliacao?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c&disciplina=9f57b622-a69f-4179-852f-b820fbc01364&periodo=70f9a350-0668-40bb-bbd0-06a2d344af6a",
+      "severidade": "alta",
+      "tipo": "objetivo_critico"
+    },
+    {
+      "aluno": {
+        "id": "725b46bc-c009-4323-b2ac-37e281f85af2",
+        "nome": "João Pedro Ramos",
+        "numero": 10
+      },
+      "descricao": "João Pedro Ramos (nº 10): frequência acumulada de 59.5%",
+      "frequencia": "59.5",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    },
+    {
+      "aluno": {
+        "id": "0edeb849-863e-47b8-997b-c854c91b374e",
+        "nome": "Lívia Antunes Rego",
+        "numero": 11
+      },
+      "descricao": "Lívia Antunes Rego (nº 11): frequência acumulada de 60.7%",
+      "frequencia": "60.7",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    },
+    {
+      "aluno": {
+        "id": "2261a458-eb6e-449c-acbe-6e59b0155ce1",
+        "nome": "Heitor Vasconcelos",
+        "numero": 8
+      },
+      "descricao": "Heitor Vasconcelos (nº 8): frequência acumulada de 79.8%",
+      "frequencia": "79.8",
+      "linkAcao": "/chamada?turma=8e86b1ca-ac59-4667-a082-01bdeda6741c",
+      "severidade": "alta",
+      "tipo": "frequencia_em_risco"
+    }
+  ],
+  "frequenciaEmRiscoForaDaLista": 1
+}

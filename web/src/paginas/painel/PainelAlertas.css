@@ -1,0 +1,53 @@
+/* Painel de alertas (M5), lista com régua (M23, ADR-0030). Somente tokens. */
+
+.alertas__item {
+  padding-left: var(--space-3);
+}
+
+.alertas__item--alta {
+  border-left: 4px solid var(--alerta-critico);
+}
+
+.alertas__item--media {
+  border-left: 4px solid var(--alerta-atencao);
+}
+
+.alertas__texto {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+  overflow-wrap: anywhere;
+}
+
+.alertas__link {
+  flex-shrink: 0;
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--brand-100);
+  text-decoration: none;
+  min-height: var(--alvo-toque-minimo);
+  min-width: var(--alvo-toque-minimo);
+  display: inline-flex;
+  align-items: center;
+  padding-inline: var(--space-2);
+}
+
+.alertas__link:hover {
+  text-decoration: underline;
+}
+
+.alertas__link:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+  border-radius: var(--radius-p);
+}
+
+/* Aviso "e mais N alunos com frequência em risco" (D-79 C): texto, não só cor. */
+.alertas__mais {
+  margin: var(--space-2) 0 0;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+}

@@ -1,0 +1,260 @@
+.cabecalho {
+  background: var(--surface-200);
+  border-bottom: 1px solid var(--border-100);
+}
+
+/* Fixo no topo só com espaço de sobra. Abaixo de 1024 px ou com pouca altura
+   (tablet deitado, zoom de 200%), rola com a página (WCAG 1.4.10). */
+@media (min-width: 1024px) and (min-height: 501px) {
+  .cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+}
+
+/* ---- Linha superior: marca | contexto | controles ---- */
+
+.cabecalho__linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-5);
+  /* Alinha com .conteudo (80rem centralizado) em telas largas. */
+  padding: var(--space-2) max(var(--space-5), calc((100% - 80rem) / 2 + var(--space-5)));
+}
+
+.cabecalho__linha--topo {
+  padding-bottom: var(--space-2);
+}
+
+.cabecalho__marca-simbolo {
+  display: none;
+}
+
+@media (max-width: 399.98px) {
+  .cabecalho__marca-horizontal {
+    display: none;
+  }
+
+  .cabecalho__marca-simbolo {
+    display: block;
+  }
+}
+
+.cabecalho__marca {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--alvo-toque-minimo);
+  border-radius: var(--radius-p);
+}
+
+/* Barra de contexto (M23, T7): cresce para ocupar o espaço entre a marca e os controles,
+   em qualquer largura. O botão Trocar abre o painel abaixo (.cabecalho__contexto). */
+.barra-contexto {
+  flex: 1 1 auto;
+  margin-left: var(--space-2);
+  min-width: 0;
+}
+
+/* Painel do SeletorContexto: fechado por padrão em qualquer largura, aberto pelo
+   botão Trocar da barra de contexto. Antes só se comportava assim no compacto. */
+.cabecalho__contexto {
+  display: none;
+  flex-basis: 100%;
+  /* Maior que a ordem padrão (0) dos outros itens da linha 1 (marca, barra de contexto,
+     controles): ao abrir, cai sozinho na linha de baixo, sem empurrar os controles do
+     usuário para fora da primeira linha. A ordem de tabulação não muda (segue o DOM). */
+  order: 1;
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border-100);
+}
+
+.cabecalho__contexto > * {
+  flex: 1 1 auto;
+}
+
+.cabecalho__contexto.cabecalho__painel--aberto {
+  display: flex;
+}
+
+/* Controles do usuário (AlternadorTema + ? + nome + Sair) */
+.cabecalho__controles {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-left: auto;
+}
+
+/* Botão que só existe abaixo de 1024 px. */
+.cabecalho__alternar-gaveta {
+  display: none;
+}
+
+/* ---- Navegação (desktop): seletor de módulo + nível 1, depois nível 2 ---- */
+
+.cabecalho__navegacao {
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecalho__nivel1 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 max(var(--space-5), calc((100% - 80rem) / 2 + var(--space-5))) var(--space-2);
+  border-top: 1px solid var(--border-100);
+}
+
+/* Regra 5 da ADR-0030: a faixa de nível 1 nunca quebra nem rola a 1024 px.
+   navegacao.largura.test.ts prova que os rótulos cabem antes de chegar aqui. */
+.cabecalho__nav--barra {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-2);
+}
+
+/* Nível 2 (abas do objeto): rola na horizontal quando não couber. */
+.cabecalho__nav--abas {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding: var(--space-1) max(var(--space-5), calc((100% - 80rem) / 2 + var(--space-5)));
+  border-top: 1px solid var(--border-100);
+}
+
+.cabecalho__aba {
+  scroll-snap-align: start;
+  white-space: nowrap;
+}
+
+/* Gaveta mobile: oculta por padrão no desktop */
+.cabecalho__gaveta {
+  display: none;
+}
+
+/* ---- Links de navegação ---- */
+
+.cabecalho__nav {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.cabecalho__nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--alvo-toque-minimo);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-m);
+  color: var(--brand-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.cabecalho__nav a:hover {
+  background: var(--surface-300);
+}
+
+/* Página atual: sublinhado espesso, não só cor. */
+.cabecalho__nav a[aria-current='page'] {
+  color: var(--brand-200);
+  background: var(--surface-brand);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: var(--space-1);
+}
+
+.cabecalho__nav a:not([aria-current='page']) {
+  text-decoration: none;
+}
+
+/* ---- Usuário e ações ---- */
+
+.cabecalho__usuario {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.cabecalho__ajuda {
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--fonte-titulo-p-peso);
+  font-size: var(--fonte-titulo-p-tamanho);
+  border-radius: var(--radius-pilula);
+  padding: 0 var(--space-2);
+}
+
+/* ---- Mobile (< 1024 px) ---- */
+
+@media (max-width: 1023.98px) {
+  .cabecalho__linha--topo {
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-2) var(--space-4);
+  }
+
+  /* A navegação de desktop (.cabecalho__navegacao) não é renderizada no mobile;
+     a gaveta monta a mesma árvore (.cabecalho__nivel1 + abas) em coluna. */
+  .cabecalho__gaveta .cabecalho__nivel1 {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
+    padding: 0;
+    border-top: none;
+  }
+
+  .cabecalho__gaveta .cabecalho__nav--abas {
+    padding: var(--space-1) 0;
+  }
+
+  /* Controles do usuário somem da linha superior no mobile (ficam na gaveta). */
+  .cabecalho__controles {
+    display: none;
+  }
+
+  .barra-contexto {
+    margin-left: 0;
+  }
+
+  .cabecalho__alternar-gaveta {
+    display: inline-flex;
+  }
+
+  /* Gaveta mobile: nav + controles do usuário. */
+  .cabecalho__gaveta {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-3);
+    flex-basis: 100%;
+    padding: var(--space-3) var(--space-4);
+    border-top: 1px solid var(--border-100);
+  }
+
+  .cabecalho__gaveta.cabecalho__painel--aberto {
+    display: flex;
+  }
+
+  .cabecalho__gaveta .cabecalho__nav {
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+
+  .cabecalho__gaveta .cabecalho__nav a {
+    width: 100%;
+  }
+
+  /* Controles do usuário dentro da gaveta. */
+  .cabecalho__controles-gaveta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--border-100);
+  }
+}

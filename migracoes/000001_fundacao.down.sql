@@ -1,0 +1,12 @@
+DROP TRIGGER IF EXISTS tg_auditoria_sem_truncate ON auditoria;
+DROP TRIGGER IF EXISTS tg_auditoria_imutavel ON auditoria;
+DROP FUNCTION IF EXISTS auditoria_imutavel();
+DROP TABLE IF EXISTS auditoria;
+DROP TABLE IF EXISTS recuperacao_senha;
+DROP TABLE IF EXISTS sessao;
+DROP TABLE IF EXISTS usuario;
+DROP TABLE IF EXISTS escola;
+DROP TYPE IF EXISTS acao_auditoria;
+DROP TYPE IF EXISTS criterio_media_anual;
+DROP TYPE IF EXISTS criterio_denominador;
+DROP TYPE IF EXISTS perfil_usuario;

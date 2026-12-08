@@ -1,0 +1,362 @@
+/* Telas de objetivos e fechamento de bimestre (M3). Somente tokens. */
+
+/* ---------- Lista de objetivos ---------- */
+
+.objetivo-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  gap: var(--space-2);
+}
+
+.objetivo-item--inativo {
+  opacity: 0.6;
+}
+
+.objetivo-item__numero {
+  padding-top: var(--space-1);
+  min-width: 2.5ch;
+  color: var(--ink-300);
+  font-variant-numeric: tabular-nums;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  text-align: right;
+}
+
+.objetivo-item__corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.objetivo-item__referencia {
+  color: var(--dado-referencia);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-family: var(--fonte-mono);
+}
+
+.objetivo-item__descricao {
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  overflow-wrap: break-word;
+}
+
+.objetivo-item__descricao--riscado {
+  text-decoration: line-through;
+  color: var(--ink-200);
+}
+
+.objetivo-item__taxa {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-variant-numeric: tabular-nums;
+}
+
+.objetivo-item__taxa--destaque {
+  color: var(--estado-atingido-texto);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.objetivo-item__acoes {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding-top: calc(var(--alvo-toque-minimo) / 2 - 16px);
+}
+
+/* Edição inline: campo de texto aparece no lugar da descrição. */
+.objetivo-item__campo-inline {
+  width: 100%;
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-2);
+  border: 2px solid var(--brand-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  color: var(--ink-100);
+  font-family: var(--fonte-corpo-familia);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  resize: none;
+  overflow: hidden;
+}
+
+.objetivo-item__campo-inline:focus {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.objetivo-item__acoes-inline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* ---------- Galeria de anexos no item de objetivo ---------- */
+
+.objetivo-item {
+  /* Permite que a galeria ocupe a linha inteira */
+  grid-template-columns: auto 1fr auto;
+  flex-wrap: wrap;
+}
+
+.objetivo-item__galeria-toggle {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-top: var(--space-1);
+}
+
+.objetivo-item__galeria {
+  grid-column: 1 / -1;
+  padding: var(--space-3) 0 var(--space-1);
+  border-top: 1px solid var(--border-100);
+}
+
+/* ---------- Formulários de novo objetivo ---------- */
+
+.objetivos__novo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px dashed var(--border-200);
+  border-radius: var(--radius-m);
+  background: var(--surface-100);
+}
+
+.objetivos__novo-grade {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-2);
+  align-items: end;
+}
+
+@media (max-width: 767.98px) {
+  .objetivos__novo-grade {
+    grid-template-columns: 1fr;
+  }
+}
+
+.objetivos__colar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+}
+
+.objetivos__colar-area {
+  width: 100%;
+  min-height: 8rem;
+  padding: var(--space-3);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  color: var(--ink-100);
+  font-family: var(--fonte-corpo-familia);
+  font-size: var(--fonte-corpo-tamanho);
+  line-height: var(--fonte-corpo-entrelinha);
+  resize: vertical;
+}
+
+.objetivos__colar-area:focus {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+  border-color: var(--brand-100);
+}
+
+.objetivos__colar-contagem {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.objetivos__colar-contagem--aviso {
+  color: var(--alerta-atencao);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* ---------- Totais ---------- */
+
+.objetivos__totais {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.objetivos__totais span {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+/* ---------- Painel de fechamento ---------- */
+
+.painel-fechamento {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-g);
+  background: var(--surface-200);
+}
+
+.painel-fechamento__titulo {
+  font-family: var(--fonte-titulo-m-familia);
+  font-size: var(--fonte-titulo-m-tamanho);
+  line-height: var(--fonte-titulo-m-entrelinha);
+  font-weight: var(--fonte-titulo-m-peso);
+  margin: 0;
+}
+
+.painel-fechamento__pendencias {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pendencia-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-100);
+}
+
+.pendencia-item__cabecalho {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.pendencia-item__descricao {
+  font-weight: var(--fonte-corpo-forte-peso);
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.pendencia-item__alunos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pendencia-item__aluno {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pilula);
+  background: var(--surface-300);
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.pendencia-item__aluno-num {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.pendencia-item__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.painel-fechamento__resumo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.painel-fechamento__resumo span {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.painel-fechamento__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Bimestre encerrado: aviso com fundo sutil, sem vermelho (só texto). */
+.aviso-encerrado {
+  padding: var(--space-4);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-brand);
+  color: var(--brand-200);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* ---------- Painel de inclusão de objetivo ---------- */
+
+.objetivos__novo-painel {
+  padding: var(--space-4);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-100);
+  margin-block: var(--space-3);
+}
+
+.objetivos__form-novo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-block-start: var(--space-3);
+}
+
+/* ---------- Conteúdos e objetivos vinculados ---------- */
+
+.objetivos__subtitulo {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+}
+
+.objetivos__data {
+  white-space: nowrap;
+}
+
+.objetivos__vinculados {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.objetivos__vinculado--inativo {
+  opacity: 0.6;
+  text-decoration: line-through;
+}

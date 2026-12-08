@@ -1,0 +1,390 @@
+/* Grade de avaliação objetivo × aluno (M3) + abas M5. Somente tokens. */
+
+/* ---- Abas de visualização (M5) ---- */
+
+.avaliacao__abas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  border-bottom: 2px solid var(--border-100);
+  margin-bottom: var(--space-4);
+}
+
+.avaliacao__aba {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-family: var(--fonte-sans);
+  color: var(--ink-200);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  border-radius: var(--radius-p) var(--radius-p) 0 0;
+  min-height: var(--alvo-toque-minimo);
+  transition: color var(--duracao-curta), border-color var(--duracao-curta);
+}
+
+.avaliacao__aba:hover {
+  color: var(--ink-100);
+}
+
+.avaliacao__aba--ativa {
+  color: var(--brand-100);
+  border-bottom-color: var(--brand-100);
+}
+
+.avaliacao__aba:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+/* ---------- Container com scroll horizontal ---------- */
+
+.grade-avaliacao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.grade-avaliacao__barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.grade-avaliacao__envio {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-avaliacao__envio--aguardando,
+.grade-avaliacao__envio--salvando {
+  color: var(--ink-300);
+}
+
+.grade-avaliacao__envio--salvo {
+  color: var(--estado-atingido-texto);
+}
+
+.grade-avaliacao__envio--nao-salvo,
+.grade-avaliacao__envio--erro {
+  color: var(--alerta-atencao);
+}
+
+.grade-avaliacao__wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  /* Rola só a grade, não o rodapé com a nota. */
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+}
+
+/* ---------- Tabela da grade ---------- */
+
+.grade-avaliacao__tabela {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: max-content;
+  background: var(--surface-200);
+}
+
+/* Primeira coluna fixa (objetivos) */
+.grade-avaliacao__tabela .grade-avaliacao__cabecalho-objetivo {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  min-width: 14rem;
+  max-width: 22rem;
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface-200);
+  border-right: 1px solid var(--border-100);
+  border-bottom: 1px solid var(--border-100);
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* Canto superior esquerdo (fixa horizontal e vertical) */
+.grade-avaliacao__tabela .grade-avaliacao__canto {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface-300);
+  border-right: 1px solid var(--border-200);
+  border-bottom: 1px solid var(--border-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+  white-space: nowrap;
+}
+
+/* Cabeçalho de aluno */
+.grade-avaliacao__tabela thead th.grade-avaliacao__cabecalho-aluno {
+  padding: 0;
+  border-bottom: 1px solid var(--border-100);
+  background: var(--surface-300);
+  vertical-align: bottom;
+}
+
+/* Taxa de êxito (coluna final no cabeçalho) */
+.grade-avaliacao__tabela thead th.grade-avaliacao__col-taxa {
+  padding: var(--space-2);
+  background: var(--surface-300);
+  border-bottom: 1px solid var(--border-100);
+  border-left: 1px solid var(--border-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+  white-space: nowrap;
+}
+
+/* Botão de cabeçalho de aluno (marcação em massa) */
+.grade-avaliacao__botao-aluno {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  width: 100%;
+  min-height: var(--alvo-toque-minimo);
+  min-width: var(--alvo-toque-minimo);
+  padding: var(--space-2) var(--space-1);
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-200);
+  font-family: var(--fonte-pequeno-familia);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  cursor: pointer;
+  text-align: center;
+  touch-action: manipulation;
+}
+
+.grade-avaliacao__botao-aluno:hover {
+  background: var(--surface-brand);
+  color: var(--brand-100);
+}
+
+.grade-avaliacao__num-aluno {
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-300);
+}
+
+.grade-avaliacao__nome-aluno {
+  /* Nome abreviado na vertical quando espaço aperta */
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-height: 7rem;
+}
+
+/* Botão de cabeçalho de objetivo (linha, marcação em massa) */
+.grade-avaliacao__botao-objetivo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-2) var(--space-1);
+  margin: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+  touch-action: manipulation;
+}
+
+.grade-avaliacao__botao-objetivo:hover {
+  background: var(--surface-brand);
+}
+
+.grade-avaliacao__ref-obj {
+  color: var(--dado-referencia);
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  font-family: var(--fonte-mono);
+  font-weight: var(--fonte-micro-peso);
+}
+
+.grade-avaliacao__desc-obj {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* Célula de avaliação */
+.grade-avaliacao__tabela td.grade-avaliacao__celula {
+  padding: 0;
+  border-bottom: 1px solid var(--border-100);
+  text-align: center;
+}
+
+/* Célula com alteração local não confirmada: borda de atenção */
+.grade-avaliacao__celula--pendente .celula-estado__desenho {
+  outline: 2px solid var(--alerta-atencao);
+  outline-offset: -1px;
+}
+
+/* Coluna de taxa de êxito */
+.grade-avaliacao__tabela td.grade-avaliacao__celula-taxa {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-100);
+  border-left: 1px solid var(--border-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--estado-atingido-texto);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.grade-avaliacao__celula-taxa--vazia {
+  color: var(--ink-300);
+  font-weight: var(--fonte-corpo-peso);
+}
+
+/* Rodapé: linha de notas */
+.grade-avaliacao__tabela tfoot td,
+.grade-avaliacao__tabela tfoot th {
+  padding: var(--space-2) var(--space-1);
+  border-top: 2px solid var(--border-200);
+  background: var(--surface-300);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Bimestre fechado: nota congelada com fundo diferente */
+.grade-avaliacao__tabela tfoot td.grade-avaliacao__nota--congelada,
+.grade-avaliacao__tabela tfoot th.grade-avaliacao__nota--congelada {
+  background: var(--surface-brand);
+  color: var(--brand-200);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-avaliacao__nota-valor {
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.grade-avaliacao__nota-cobertura {
+  color: var(--ink-300);
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+}
+
+.grade-avaliacao__nota-nula {
+  color: var(--ink-300);
+}
+
+.grade-avaliacao__tabela tfoot th {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  text-align: left;
+  padding-inline: var(--space-3);
+  border-right: 1px solid var(--border-100);
+}
+
+/* ---------- Menu de marcação em massa ---------- */
+
+.grade-avaliacao__menu-massa {
+  position: absolute;
+  z-index: 10;
+  padding: var(--space-2);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  box-shadow: var(--shadow-m);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 10rem;
+}
+
+.grade-avaliacao__menu-massa button {
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-m);
+  background: transparent;
+  color: var(--ink-100);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.grade-avaliacao__menu-massa button:hover {
+  background: var(--surface-300);
+}
+
+/* ---------- Responsivo ---------- */
+
+/* Abaixo de 1024 px: coluna de objetivos mais estreita */
+@media (max-width: 1023.98px) {
+  .grade-avaliacao__tabela .grade-avaliacao__cabecalho-objetivo {
+    min-width: 10rem;
+    max-width: 14rem;
+  }
+
+  .grade-avaliacao__nome-aluno {
+    max-height: 5rem;
+  }
+}
+
+/* Menu de contexto com posicionamento relativo no th; tooltip com nome completo */
+.grade-avaliacao__th-aluno {
+  position: relative;
+}
+
+.grade-avaliacao__th-aluno::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink-100);
+  color: var(--ink-invertido);
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-peso);
+  writing-mode: horizontal-tb;
+  white-space: nowrap;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-m);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--duracao-curta);
+  z-index: 20;
+}
+
+.grade-avaliacao__th-aluno:hover::after,
+.grade-avaliacao__th-aluno:focus-within::after {
+  opacity: 1;
+}

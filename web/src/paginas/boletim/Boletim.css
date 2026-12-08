@@ -1,0 +1,430 @@
+/* Boletim individual (M5). Somente tokens. */
+
+.boletim-pagina {
+  max-width: 64rem;
+  margin-inline: auto;
+}
+
+.boletim-cabecalho-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+/* ---- Artigo principal ---- */
+
+.boletim {
+  background: var(--surface-200);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  padding: var(--space-6);
+}
+
+/* ---- Cabeçalho ---- */
+
+.boletim__cabecalho {
+  margin-bottom: var(--space-5);
+  border-bottom: 2px solid var(--border-100);
+  padding-bottom: var(--space-5);
+}
+
+.boletim__nome-escola {
+  font-size: var(--fonte-titulo-m-tamanho);
+  font-weight: var(--fonte-titulo-m-peso);
+  color: var(--ink-100);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.boletim__endereco-escola {
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.boletim__titulo {
+  font-size: var(--fonte-titulo-g-tamanho);
+  font-weight: var(--fonte-titulo-g-peso);
+  line-height: var(--fonte-titulo-g-entrelinha);
+  color: var(--brand-200);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.boletim__info-aluno {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.boletim__info-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.boletim__info-item dt {
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-300);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.boletim__info-item dd {
+  font-size: var(--fonte-corpo-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+  margin: 0;
+}
+
+/* ---- Tabela de notas ---- */
+
+.boletim__secao-notas {
+  margin-bottom: var(--space-5);
+}
+
+.boletim__wrapper-tabela {
+  position: relative; /* contém o texto só para leitor de tela das células */
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+}
+
+.boletim__tabela {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.boletim__tabela thead tr {
+  background: var(--surface-300);
+}
+
+.boletim__th-disciplina {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--fonte-corpo-forte-peso);
+  border-bottom: 2px solid var(--border-100);
+  min-width: 12rem;
+  white-space: nowrap;
+}
+
+.boletim__th-periodo,
+.boletim__th-media {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--fonte-corpo-forte-peso);
+  border-bottom: 2px solid var(--border-100);
+  min-width: 4.5rem;
+  white-space: nowrap;
+}
+
+.boletim__th-faltas,
+.boletim__th-frequencia {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--fonte-corpo-forte-peso);
+  border-bottom: 2px solid var(--border-100);
+  min-width: 5rem;
+  white-space: nowrap;
+}
+
+.boletim__th-resultado {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  font-weight: var(--fonte-corpo-forte-peso);
+  border-bottom: 2px solid var(--border-100);
+  min-width: 9rem;
+  white-space: nowrap;
+}
+
+.boletim__linha:nth-child(even) {
+  background: var(--surface-300);
+}
+
+.boletim__nome-disciplina {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-peso);
+  font-size: var(--fonte-pequeno-tamanho);
+}
+
+.boletim__celula-nota {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+}
+
+.boletim__celula-media {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+}
+
+.boletim__celula-faltas,
+.boletim__celula-frequencia {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+}
+
+.boletim__celula-resultado {
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border-100);
+}
+
+/* ---- Badges de resultado ---- */
+
+.boletim__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pilula);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  white-space: nowrap;
+}
+
+.boletim__badge--aprovado {
+  background: color-mix(in srgb, var(--estado-atingido) var(--estado-opacidade-fundo), transparent);
+  color: var(--estado-atingido-texto);
+}
+
+.boletim__badge--reprovado {
+  background: color-mix(in srgb, var(--estado-falta) var(--estado-opacidade-fundo), transparent);
+  color: var(--estado-falta-texto);
+}
+
+.boletim__badge--em-curso {
+  background: var(--surface-300);
+  color: var(--ink-200);
+}
+
+.boletim__badge--sem-dados {
+  background: var(--surface-300);
+  color: var(--ink-300);
+}
+
+/* ---- Rodapé ---- */
+
+.boletim__rodape {
+  border-top: 2px solid var(--border-100);
+  padding-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.boletim__info-final {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.boletim__nota-frequencia {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+}
+
+.boletim__nota-frequencia p {
+  margin: 0;
+}
+
+.boletim__assinatura {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px dashed var(--border-100);
+  border-radius: var(--radius-m);
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+}
+
+.boletim__confidencial {
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  color: var(--ink-300);
+  text-align: center;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-p);
+  background: var(--surface-300);
+}
+
+/* ---- Impressão ---- */
+
+@media print {
+  .boletim-cabecalho-nav {
+    display: none;
+  }
+
+  .boletim-pagina {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .boletim {
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    background: white;
+  }
+
+  .boletim__wrapper-tabela {
+    overflow: visible;
+    border: none;
+    border-radius: 0;
+  }
+
+  .boletim__tabela {
+    font-size: 11px;
+  }
+
+  .boletim__nome-escola {
+    font-size: 16px;
+  }
+
+  .boletim__titulo {
+    font-size: 18px;
+  }
+
+  @page {
+    margin: 1.5cm;
+  }
+
+  .boletim {
+    page-break-after: always;
+  }
+}
+
+/* ---- Responsivo: mobile ---- */
+
+@media (max-width: 599.98px) {
+  .boletim {
+    padding: var(--space-4);
+  }
+
+  .boletim__info-aluno {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Marcas do resultado "promovido" (D-60), em texto ---- */
+
+.boletim__marca-resultado {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--ink-200);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+}
+
+/* ---- Memória de cálculo (RF-BOL-08) ---- */
+
+.boletim__memoria {
+  margin-top: var(--space-5);
+  margin-bottom: var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-100);
+}
+
+.boletim__memoria-titulo {
+  margin: 0 0 var(--space-2);
+  font-size: var(--fonte-titulo-m-tamanho);
+  font-weight: var(--fonte-titulo-m-peso);
+}
+
+.boletim__memoria-subtitulo {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: var(--fonte-corpo-forte-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.boletim__memoria-lista {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.boletim__memoria-lista li + li {
+  margin-top: var(--space-1);
+}
+
+/* Tablet: espaçamento interno menor para a tabela caber, com "Frequência" e "Resultado" à vista. */
+@media (max-width: 1023px) {
+  .boletim {
+    padding: var(--space-4);
+  }
+
+  .boletim__th-disciplina {
+    min-width: 8rem;
+  }
+
+  .boletim__th-periodo,
+  .boletim__th-media,
+  .boletim__th-faltas,
+  .boletim__th-frequencia,
+  .boletim__th-resultado {
+    min-width: 0;
+  }
+
+  .boletim__th-disciplina,
+  .boletim__th-periodo,
+  .boletim__th-media,
+  .boletim__th-faltas,
+  .boletim__th-frequencia,
+  .boletim__th-resultado,
+  .boletim__nome-disciplina,
+  .boletim__celula-nota,
+  .boletim__celula-media,
+  .boletim__celula-faltas,
+  .boletim__celula-frequencia,
+  .boletim__celula-resultado {
+    padding: var(--space-2) var(--space-1);
+  }
+}
+
+/* Memória dos períodos por notas ou mistos (M9a). Somente tokens. */
+.boletim__memoria-rolagem {
+  overflow-x: auto;
+}
+
+.boletim__memoria-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.boletim__memoria-tabela th,
+.boletim__memoria-tabela td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-100);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.boletim__memoria-data {
+  color: var(--ink-200);
+  font-weight: var(--fonte-corpo-peso);
+}

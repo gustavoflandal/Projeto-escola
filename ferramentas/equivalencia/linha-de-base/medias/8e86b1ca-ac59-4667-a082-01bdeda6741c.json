@@ -1,0 +1,1316 @@
+{
+  "alunos": [
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "9",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "3.8",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "2.5",
+            "2.5",
+            "2.5",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "7.5",
+          "nome": "Arte",
+          "notas": [
+            "5",
+            "7.5",
+            "7.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "3.8",
+          "nome": "Matemática",
+          "notas": [
+            "5",
+            "5",
+            "5",
+            "0"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "9.4",
+          "nome": "História",
+          "notas": [
+            "7.5",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "3.1",
+          "nome": "Geografia",
+          "notas": [
+            "0",
+            "0",
+            "2.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "9.4",
+          "nome": "Ciências",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "9c0ee4a9-c134-474f-acca-d7af551a0da6",
+      "nome": "Alice Ferreira Prado",
+      "numero": 1
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "7.8",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "10",
+            "10",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "5.6",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "2.5",
+            "5",
+            "5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "1.9",
+          "nome": "Matemática",
+          "notas": [
+            "0",
+            "0",
+            "0",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "10",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "7.5",
+          "nome": "Geografia",
+          "notas": [
+            "5",
+            "7.5",
+            "7.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 9,
+          "frequenciaAnual": "94.7",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "6.9",
+          "nome": "Ciências",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            "5"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "a7cc2261-927f-4964-acbc-b25c07b03931",
+      "nome": "Bento Araújo Lins",
+      "numero": 2
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "5.3",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "5",
+            "5",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "10",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "9.4",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "4.4",
+          "nome": "Matemática",
+          "notas": [
+            "0",
+            "2.5",
+            "5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "10",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "10",
+          "nome": "Geografia",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 11,
+          "frequenciaAnual": "93.5",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "5",
+          "nome": "Ciências",
+          "notas": [
+            "2.5",
+            "2.5",
+            "5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "50cee34a-0c0b-4047-b46f-8074d86168bf",
+      "nome": "Cecília Torres Mota",
+      "numero": 3
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "5.3",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "2.5",
+            "2.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "10",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "7.5",
+          "nome": "Educação Física",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "9.4",
+          "nome": "Matemática",
+          "notas": [
+            "7.5",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "8.1",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "2.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "8.8",
+          "nome": "Geografia",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 8,
+          "frequenciaAnual": "95.3",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "7.5",
+          "nome": "Ciências",
+          "notas": [
+            "5",
+            "7.5",
+            "7.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "b6ef4940-9ed3-4309-9388-862742fb6198",
+      "nome": "Davi Nogueira Sá",
+      "numero": 4
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "8.4",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "7.5",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "9.4",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "8.1",
+          "nome": "Educação Física",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "9.4",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "10",
+          "nome": "Matemática",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "5",
+          "nome": "História",
+          "notas": [
+            "5",
+            "5",
+            "5",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "5.6",
+          "nome": "Geografia",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            "0"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "10",
+          "nome": "Ciências",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "57cd3e13-885c-48f8-b960-c6583a4e1a8e",
+      "nome": "Elisa Rocha Batista",
+      "numero": 5
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "8.5",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "4",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "8.1",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "2.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "8.8",
+          "nome": "Arte",
+          "notas": [
+            "7.5",
+            "10",
+            "10",
+            "7.5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "8.8",
+          "nome": "Matemática",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "5",
+          "nome": "História",
+          "notas": [
+            "2.5",
+            "2.5",
+            "5",
+            "10"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "1.3",
+          "nome": "Geografia",
+          "notas": [
+            "0",
+            "0",
+            "0",
+            "5"
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.9",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "10",
+          "nome": "Ciências",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "276c512c-bacf-48fc-8b07-b68c1f68acf1",
+      "nome": "Felipe Cardoso Neves",
+      "numero": 6
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "8",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "4",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "2.5",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "2.5",
+            "2.5",
+            "2.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "7.5",
+          "nome": "Arte",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "5",
+          "nome": "Matemática",
+          "notas": [
+            "5",
+            "5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "9.2",
+          "nome": "História",
+          "notas": [
+            "7.5",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "1.7",
+          "nome": "Geografia",
+          "notas": [
+            "0",
+            "2.5",
+            "2.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 7,
+          "frequenciaAnual": "95.8",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "10",
+          "nome": "Ciências",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "50bd44f5-f8dc-4efb-9e64-f683eff726b4",
+      "nome": "Gabriela Pires Leal",
+      "numero": 7
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "8",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "4",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "4.2",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "2.5",
+            "5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "0",
+          "nome": "Matemática",
+          "notas": [
+            "0",
+            "0",
+            "0",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "10",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "7.5",
+          "nome": "Geografia",
+          "notas": [
+            "5",
+            "7.5",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "7.5",
+          "nome": "Ciências",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            null
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "2261a458-eb6e-449c-acbe-6e59b0155ce1",
+      "nome": "Heitor Vasconcelos",
+      "numero": 8
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "5.3",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "10",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "10",
+          "nome": "Educação Física",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "5",
+          "nome": "Matemática",
+          "notas": [
+            "2.5",
+            "5",
+            "7.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "10",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "10",
+          "nome": "Geografia",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 34,
+          "frequenciaAnual": "79.8",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "4.2",
+          "nome": "Ciências",
+          "notas": [
+            "2.5",
+            "5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "e5a0f388-d99f-452c-90d1-7033d81c6a03",
+      "nome": "Íris Monteiro Gil",
+      "numero": 9
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "5.2",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "8",
+            "2.5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "10",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "7.5",
+          "nome": "Educação Física",
+          "notas": [
+            "7.5",
+            "7.5",
+            "7.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "9.2",
+          "nome": "Matemática",
+          "notas": [
+            "7.5",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "10",
+          "nome": "História",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "10",
+          "nome": "Geografia",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 68,
+          "frequenciaAnual": "59.5",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "8.3",
+          "nome": "Ciências",
+          "notas": [
+            "7.5",
+            "7.5",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "725b46bc-c009-4323-b2ac-37e281f85af2",
+      "nome": "João Pedro Ramos",
+      "numero": 10
+    },
+    {
+      "disciplinas": [
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "mediaAnual": "8.7",
+          "nome": "Língua Portuguesa",
+          "notas": [
+            "6",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "mediaAnual": "10",
+          "nome": "Língua Inglesa",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "mediaAnual": "5.8",
+          "nome": "Educação Física",
+          "notas": [
+            "5",
+            "5",
+            "7.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "mediaAnual": "10",
+          "nome": "Arte",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "mediaAnual": "10",
+          "nome": "Matemática",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "mediaAnual": "2.5",
+          "nome": "História",
+          "notas": [
+            "2.5",
+            "2.5",
+            "2.5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "mediaAnual": "5",
+          "nome": "Geografia",
+          "notas": [
+            "5",
+            "5",
+            "5",
+            null
+          ],
+          "resultado": "em_curso"
+        },
+        {
+          "faltasAnuais": 66,
+          "frequenciaAnual": "60.7",
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "mediaAnual": "10",
+          "nome": "Ciências",
+          "notas": [
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "resultado": "em_curso"
+        }
+      ],
+      "id": "0edeb849-863e-47b8-997b-c854c91b374e",
+      "nome": "Lívia Antunes Rego",
+      "numero": 11
+    }
+  ],
+  "anoLetivo": 2026,
+  "criterioUsado": "cadastrados",
+  "turmaId": "8e86b1ca-ac59-4667-a082-01bdeda6741c"
+}

@@ -1,0 +1,122 @@
+/* Aba Perfil de avaliação (M8): só o que as classes da fundação visual não cobrem. Somente tokens. */
+
+/* Marca de item travado: cadeado e o texto, nunca só o ícone nem só a cor. */
+.perfil-travado {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+  color: var(--estado-nao-atingido-texto);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.perfil-travado svg {
+  flex: none;
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+.perfil-travado__motivo {
+  color: var(--ink-200);
+  font-weight: var(--fonte-corpo-peso);
+}
+
+/* Faixa de estado do perfil (livre ou travado). */
+.perfil-estado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.perfil-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* Fieldset de leitura: a coordenação vê tudo, sem poder editar. */
+.perfil-corpo {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* Linha de faixa ou de conceito: dois campos e o botão de remover alinhados. */
+.perfil-linha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)) auto;
+  gap: var(--space-3);
+  align-items: end;
+}
+
+/* Item de um ajuste por série: "igual ao ano" ou valor próprio. */
+.perfil-herda {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+}
+
+.perfil-herda__legenda {
+  padding: 0 var(--space-1);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.perfil-herda__opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-5);
+}
+
+.perfil-ajuste {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: var(--surface-100);
+}
+
+.perfil-ajuste__cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.perfil-ajuste__itens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: var(--space-3);
+  align-items: start;
+}
+
+/* Diálogo de confirmação (nativo): sem sombra decorativa, contorno de 2 px. */
+.perfil-dialogo {
+  max-width: min(32rem, calc(100vw - var(--space-5)));
+  padding: var(--space-5);
+  border: 2px solid var(--border-controle);
+  border-radius: var(--radius-g);
+  background: var(--surface-200);
+  color: var(--ink-100);
+}
+
+.perfil-dialogo::backdrop {
+  background: var(--veu-leve);
+}
+
+.perfil-dialogo__corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}

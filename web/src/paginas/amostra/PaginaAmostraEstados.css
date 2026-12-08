@@ -1,0 +1,120 @@
+.amostra__cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-5);
+  background: var(--surface-200);
+  border-bottom: 1px solid var(--border-100);
+}
+
+.amostra__marca {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--alvo-toque-minimo);
+  border-radius: var(--radius-p);
+}
+
+.amostra__intro,
+.amostra__nota {
+  color: var(--ink-200);
+  margin-top: var(--space-2);
+}
+
+.amostra__nota {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.amostra section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.amostra__legenda {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--space-2) var(--space-4);
+}
+
+.amostra__legenda li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.amostra__legenda li > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.amostra__token {
+  color: var(--ink-200);
+}
+
+/* Grade: rola na horizontal com a primeira coluna fixa. */
+.amostra__rolagem {
+  overflow-x: auto;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+}
+
+.amostra__grade {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 100%;
+}
+
+.amostra__grade th,
+.amostra__grade td {
+  padding: var(--space-1);
+  border-bottom: 1px solid var(--border-100);
+  text-align: center;
+}
+
+.amostra__grade tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.amostra__grade thead th {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+  padding: var(--space-2) var(--space-1);
+}
+
+.amostra__grade .amostra__fixa {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 14rem;
+  max-width: 22rem;
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  background: var(--surface-200);
+  border-right: 1px solid var(--border-100);
+  font-weight: var(--fonte-corpo-peso);
+}
+
+.amostra__grade .amostra__linha-interativa > th {
+  font-weight: var(--fonte-corpo-forte-peso);
+  background: var(--surface-brand);
+}
+
+@media (max-width: 1023.98px) {
+  .amostra__cabecalho {
+    padding: var(--space-2) var(--space-4);
+  }
+
+  .amostra__grade .amostra__fixa {
+    min-width: 10rem;
+    max-width: 12rem;
+  }
+}

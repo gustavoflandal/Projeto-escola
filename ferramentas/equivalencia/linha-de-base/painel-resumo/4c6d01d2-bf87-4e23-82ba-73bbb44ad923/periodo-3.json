@@ -1,0 +1,665 @@
+{
+  "alunos": [
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "92.3",
+      "id": "7914f327-81bc-4b44-8e4a-412803a8af01",
+      "nome": "Ana Clara Bastos",
+      "numero": 1,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "afc9b76d-ec79-473f-a779-eb4db1082d5b",
+      "nome": "Arthur Menezes",
+      "numero": 2,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "87.2",
+      "id": "1acb562e-7b98-4ec2-9c32-68501d2d8ec9",
+      "nome": "Beatriz Lobo",
+      "numero": 3,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "51013a99-f980-4165-9e10-12912bd1b034",
+      "nome": "Caio Henrique Paz",
+      "numero": 4,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "5a5995cf-7462-4186-be8d-af084632fcc3",
+      "nome": "Carolina Seixas",
+      "numero": 5,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "92.3",
+      "id": "e2ffc81e-149d-4551-9e83-cf9198c79a85",
+      "nome": "Daniel Quintana",
+      "numero": 6,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "94.9",
+      "id": "69883386-41cf-47f9-b21a-3b23bc10f090",
+      "nome": "Emanuelly Rios",
+      "numero": 7,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "97.4",
+      "id": "03f7ac17-9cdb-45a3-99cc-236b50df46de",
+      "nome": "Enzo Gabriel Faria",
+      "numero": 8,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "44729e65-2959-4592-b54d-cbef702a4cc7",
+      "nome": "Fernanda Lima",
+      "numero": 9,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "a448c1b8-df7a-4543-a40a-b6a14a8b10e3",
+      "nome": "Gael Moraes",
+      "numero": 10,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "ac7cb93d-6155-40d7-ac7e-60cdff283836",
+      "nome": "Giulia Aragão",
+      "numero": 11,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "94.9",
+      "id": "8f26f438-471e-4e1d-b7ab-6ef7de00cafb",
+      "nome": "Gustavo Rangel",
+      "numero": 12,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "87.2",
+      "id": "ca7e4cfc-7510-4d73-9c1b-d6cc8d0f7338",
+      "nome": "Helena Sampaio",
+      "numero": 13,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "89.7",
+      "id": "735fb6cc-fda7-4b32-b132-70f47d88ef02",
+      "nome": "Isaac Bittencourt",
+      "numero": 14,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "7de95a94-1e8c-44ef-af58-0ad220bb1974",
+      "nome": "Isabela Furtado",
+      "numero": 15,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "97.4",
+      "id": "cd69fdec-a277-41bb-b152-fdddbf51a5ae",
+      "nome": "Joaquim Damasceno",
+      "numero": 16,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "40248c2b-ede9-4a7a-afeb-87d5c27ddfe4",
+      "nome": "Júlia Couto",
+      "numero": 17,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "94.9",
+      "id": "b51b5105-3e99-4951-a47a-c315978fc55b",
+      "nome": "Kevin Albuquerque",
+      "numero": 18,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "97.4",
+      "id": "a5c91113-31a8-4aa8-817c-8304f9fea551",
+      "nome": "Larissa Peixoto",
+      "numero": 19,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "09be5793-494b-4baf-8c2e-9801e194864a",
+      "nome": "Lorenzo Viana",
+      "numero": 20,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "37786ea6-a7db-4bdb-a21c-348852cf0b8f",
+      "nome": "Manuela Godoy",
+      "numero": 21,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "87.2",
+      "id": "011ad731-9b13-4b26-8674-41ff303c420b",
+      "nome": "Miguel Tavares",
+      "numero": 22,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "8df41212-0b9c-433f-9a78-28743501f7b1",
+      "nome": "Nicole Brito",
+      "numero": 23,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 1,
+      "frequencia": "92.3",
+      "id": "70fff0c5-96fd-4565-aa45-a6e00fb59f27",
+      "nome": "Pedro Henrique Sales",
+      "numero": 24,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "288bc705-a866-47c3-aa98-2e862874b45f",
+      "nome": "Rafaela Duarte",
+      "numero": 25,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "94.9",
+      "id": "012a8bc3-f6e1-429d-a1ce-331b24c77480",
+      "nome": "Samuel Caldas",
+      "numero": 26,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "97.4",
+      "id": "49da1d33-69eb-4e9e-bf62-0bb458071094",
+      "nome": "Sofia Marinho",
+      "numero": 27,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    },
+    {
+      "cobertura": {
+        "avaliados": 4,
+        "cadastrados": 4
+      },
+      "disciplinasAbaixo": 0,
+      "frequencia": "92.3",
+      "id": "ae68a734-cd44-4b43-a5f6-ab90f8e22ce9",
+      "nome": "Valentina Cunha",
+      "numero": 28,
+      "reprovadoEm": 0,
+      "situacao": "em_curso",
+      "totalDisciplinas": 8
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+      "media": null,
+      "nome": "Língua Portuguesa",
+      "parcial": true
+    },
+    {
+      "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+      "media": null,
+      "nome": "Língua Inglesa",
+      "parcial": true
+    },
+    {
+      "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+      "media": null,
+      "nome": "Educação Física",
+      "parcial": true
+    },
+    {
+      "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+      "media": null,
+      "nome": "Arte",
+      "parcial": true
+    },
+    {
+      "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+      "media": "7.9",
+      "nome": "Matemática",
+      "parcial": false
+    },
+    {
+      "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+      "media": null,
+      "nome": "História",
+      "parcial": true
+    },
+    {
+      "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+      "media": null,
+      "nome": "Geografia",
+      "parcial": true
+    },
+    {
+      "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+      "media": null,
+      "nome": "Ciências",
+      "parcial": true
+    }
+  ],
+  "escala": {
+    "maxima": "10",
+    "minima": "0",
+    "notaMinima": "6"
+  },
+  "evolucao": [
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": "6.9",
+          "parcial": true
+        },
+        {
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 1
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": "7.4",
+          "parcial": false
+        },
+        {
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 2
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": "7.9",
+          "parcial": false
+        },
+        {
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 3
+    },
+    {
+      "aberto": true,
+      "disciplinas": [
+        {
+          "id": "15f7b664-ea37-4b6d-9518-79bfb7d8104f",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "0bb2fde4-c8a2-4b79-ab7d-6993b6ec5656",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "b002d4b8-1fdb-485e-8963-3989cef057c7",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "e0a02bae-70bd-4c37-9e1c-eea68256b271",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "9f57b622-a69f-4179-852f-b820fbc01364",
+          "media": "8.1",
+          "parcial": true
+        },
+        {
+          "id": "3dd2969f-9bfc-485f-bd1b-b712612d3c19",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "2b88a386-8c56-4329-9102-8dd94f790a58",
+          "media": null,
+          "parcial": true
+        },
+        {
+          "id": "fc647bcc-f879-46fd-90a5-64837b633294",
+          "media": null,
+          "parcial": true
+        }
+      ],
+      "periodoNumero": 4
+    }
+  ],
+  "frequencia": {
+    "dias": 1092,
+    "faltas": 73,
+    "justificadas": 0,
+    "percentual": "93.3",
+    "presencas": 1019
+  },
+  "objetivos": {
+    "atingidos": 89,
+    "naoAtingidos": 23,
+    "naoAvaliados": 0
+  },
+  "periodo": {
+    "aberto": true,
+    "id": "aa426c7a-c67e-4867-a752-0f1a6774039f",
+    "numero": 3
+  },
+  "situacao": {
+    "aprovados": 0,
+    "emCurso": 28,
+    "reprovados": 0,
+    "semDados": 0,
+    "total": 28
+  },
+  "turma": {
+    "id": "4c6d01d2-bf87-4e23-82ba-73bbb44ad923",
+    "nome": "7ºA"
+  }
+}

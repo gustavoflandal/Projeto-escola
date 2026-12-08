@@ -1,0 +1,342 @@
+/* Grade de notas aluno × instrumento (M9a). Somente tokens. */
+
+.grade-notas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.grade-notas__barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.grade-notas__envio {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+  margin: 0;
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-notas__envio--salvo {
+  color: var(--estado-atingido-texto);
+}
+
+.grade-notas__envio--nao-salvo,
+.grade-notas__envio--erro {
+  color: var(--estado-nao-atingido-texto);
+}
+
+.grade-notas__wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+}
+
+.grade-notas__tabela {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: max-content;
+  background: var(--surface-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+.grade-notas__tabela th,
+.grade-notas__tabela td {
+  border-bottom: 1px solid var(--border-100);
+}
+
+/* ---- Cabeçalhos fixos ---- */
+
+.grade-notas__tabela thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface-300);
+  text-align: left;
+  vertical-align: bottom;
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-notas__tabela .grade-notas__canto,
+.grade-notas__tabela .grade-notas__cab-aluno {
+  position: sticky;
+  left: 0;
+  min-width: 13rem;
+  padding: var(--space-2) var(--space-3);
+  border-right: 1px solid var(--border-200);
+  background: var(--surface-200);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.grade-notas__tabela thead .grade-notas__canto {
+  z-index: 3;
+  background: var(--surface-300);
+}
+
+.grade-notas__tabela tbody .grade-notas__cab-aluno,
+.grade-notas__tabela tfoot .grade-notas__cab-aluno {
+  z-index: 1;
+}
+
+.grade-notas__num-aluno {
+  display: inline-block;
+  min-width: 1.5rem;
+  margin-right: var(--space-2);
+  color: var(--ink-300);
+  font-size: var(--fonte-micro-tamanho);
+  font-variant-numeric: tabular-nums;
+}
+
+.grade-notas__cab-instrumento {
+  min-width: 9rem;
+  max-width: 12rem;
+}
+
+.grade-notas__cab-instrumento span {
+  display: block;
+  font-weight: var(--fonte-corpo-peso);
+  color: var(--ink-200);
+}
+
+.grade-notas__tabela .grade-notas__cab-instrumento .grade-notas__ref {
+  color: var(--ink-100);
+  font-family: var(--fonte-mono);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-notas__tabela .grade-notas__cab-instrumento .grade-notas__etiqueta {
+  margin-top: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--alerta-atencao);
+  border-radius: var(--radius-p);
+  color: var(--estado-nao-atingido-texto);
+  font-size: var(--fonte-micro-tamanho);
+}
+
+.grade-notas__cab-media {
+  min-width: 11rem;
+  border-left: 1px solid var(--border-200);
+}
+
+/* ---- Células ---- */
+
+.grade-notas__tabela td.grade-notas__celula {
+  padding: 0;
+  vertical-align: top;
+}
+
+.nota-celula {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-1);
+}
+
+.nota-celula__linha {
+  display: flex;
+  align-items: stretch;
+}
+
+.nota-celula__campo {
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  width: 5rem;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-p) 0 0 var(--radius-p);
+  background: var(--surface-200);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.nota-celula--especial .nota-celula__campo {
+  border-style: dashed;
+  color: var(--ink-200);
+  font-style: italic;
+  text-align: center;
+}
+
+.nota-celula--nao-confirmada .nota-celula__campo {
+  outline: 2px solid var(--alerta-atencao);
+  outline-offset: -1px;
+}
+
+.nota-celula--erro .nota-celula__campo {
+  border: 2px solid var(--alerta-critico);
+}
+
+.nota-celula__menu-botao {
+  box-sizing: border-box;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  border: 1px solid var(--border-controle);
+  border-left: 0;
+  border-radius: 0 var(--radius-p) var(--radius-p) 0;
+  background: var(--surface-300);
+  color: var(--ink-100);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.nota-celula__erro {
+  color: var(--alerta-critico);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.nota-celula__menu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  max-width: 12rem;
+  padding: var(--space-2);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+}
+
+.nota-celula__menu-legenda {
+  font-size: var(--fonte-micro-tamanho);
+}
+
+.nota-celula--leitura {
+  display: inline-block;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-3) var(--space-3);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.nota-celula--leitura.nota-celula--especial {
+  color: var(--ink-200);
+  font-style: italic;
+  text-align: center;
+}
+
+/* ---- Média, rodapé e memória ---- */
+
+.grade-notas__tabela td.grade-notas__media {
+  padding: var(--space-2) var(--space-3);
+  border-left: 1px solid var(--border-200);
+  vertical-align: top;
+}
+
+.grade-notas__tabela td.grade-notas__media--congelada {
+  background: var(--surface-brand);
+}
+
+.grade-notas__media-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.grade-notas__media-botao {
+  align-self: flex-start;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-p);
+  background: var(--surface-200);
+  color: var(--ink-100);
+  font-weight: var(--fonte-corpo-forte-peso);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.grade-notas__media-detalhe {
+  color: var(--ink-200);
+  font-size: var(--fonte-micro-tamanho);
+}
+
+.grade-notas__congelada {
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--brand-100);
+  border-radius: var(--radius-p);
+  color: var(--brand-200);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.grade-notas__tabela tfoot td,
+.grade-notas__tabela tfoot th {
+  border-top: 2px solid var(--border-200);
+  background: var(--surface-300);
+}
+
+.grade-notas__rodape {
+  padding: var(--space-2) var(--space-3);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.grade-notas__memoria-rolagem {
+  overflow-x: auto;
+}
+
+.grade-notas__memoria {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fonte-pequeno-tamanho);
+}
+
+.grade-notas__memoria th,
+.grade-notas__memoria td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border-100);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.grade-notas__resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.grade-notas__resumo dt {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+}
+
+.grade-notas__resumo dd {
+  margin: 0;
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Atalhos do fechamento: um aluno por linha, com as duas ações ao lado. */
+.pendencia-nota__aluno {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  /* A pílula cheia vira bolha quando a confirmação abre dentro dela: cantos de cartão. */
+  border-radius: var(--radius-m);
+}
+
+.pendencia-nota__acoes {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-left: auto;
+}

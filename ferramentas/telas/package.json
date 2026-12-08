@@ -1,0 +1,12 @@
+{
+  "name": "alcance-capturas-de-tela",
+  "private": true,
+  "type": "module",
+  "description": "Gera as capturas de tela versionadas em docs/telas/ (dados fictícios do banco alcance_demo).",
+  "scripts": {
+    "capturar": "node capturar.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.64.0"
+  }
+}

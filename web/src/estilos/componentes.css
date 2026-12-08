@@ -1,0 +1,932 @@
+/* Componentes compartilhados das telas do M1: formulários, tabelas, abas e confirmações.
+   Somente tokens (tokens.css). */
+
+/* ---------- Texto ---------- */
+
+.texto-secundario {
+  color: var(--ink-200);
+}
+
+.texto-pequeno {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* ---------- Seções e cartões ---------- */
+
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.secao__cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: var(--surface-200);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-g);
+}
+
+.cartao:focus-visible,
+[tabindex='-1']:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1023.98px) {
+  .cartao {
+    padding: var(--space-4);
+  }
+}
+
+/* ---------- Ações ---------- */
+
+/* Botão ligado (aria-pressed) ou que abriu um painel (aria-expanded): borda de 2 px em
+   brand-100, e não só a cor de fundo. O texto também muda, ex.: "Responsáveis (aberto)". */
+.botao[aria-pressed='true'],
+.botao--secundario[aria-expanded='true'] {
+  border: 2px solid var(--brand-100);
+  background: var(--surface-brand);
+  color: var(--brand-200);
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.botao--perigo {
+  background: var(--alerta-critico);
+  color: var(--ink-invertido);
+}
+
+.botao--perigo:hover:not([aria-disabled='true']),
+.botao--perigo:active:not([aria-disabled='true']) {
+  background: color-mix(in srgb, var(--alerta-critico) 80%, var(--ink-100));
+  color: var(--ink-invertido);
+  text-decoration: underline;
+}
+
+.botao--link {
+  background: transparent;
+  color: var(--brand-100);
+  border-color: transparent;
+  text-decoration: underline;
+  padding: 0 var(--space-2);
+}
+
+.botao--link:hover:not([aria-disabled='true']) {
+  background: transparent;
+  color: var(--brand-200);
+  text-decoration-thickness: 2px;
+}
+
+.botao--compacto {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  min-height: auto;
+}
+
+/* ---------- Formulários ---------- */
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.formulario__grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+}
+
+/* Variante que estica os cartões para a mesma altura na linha. */
+.formulario__grade--esticar {
+  align-items: stretch;
+}
+
+.formulario__largo {
+  grid-column: 1 / -1;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+}
+
+.campo__entrada-senha {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.campo__entrada-senha input {
+  padding-right: calc(var(--alvo-toque-minimo) + var(--space-1));
+}
+
+.campo__toggle-senha {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: var(--alvo-toque-minimo);
+  height: var(--alvo-toque-minimo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--ink-300);
+  padding: 0;
+  border-radius: var(--radius-m);
+  flex-shrink: 0;
+}
+
+.campo__toggle-senha:hover {
+  color: var(--ink-100);
+}
+
+.campo__toggle-senha:focus-visible {
+  outline: 2px solid var(--brand-100);
+  outline-offset: -2px;
+}
+
+.campo--marcacao {
+  justify-content: center;
+}
+
+.marcacao {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+  cursor: pointer;
+}
+
+.marcacao input {
+  width: var(--space-5);
+  height: var(--space-5);
+  margin: 0;
+  accent-color: var(--brand-100);
+  flex: none;
+}
+
+.grupo-opcoes {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.grupo-opcoes__legenda {
+  padding: 0;
+  margin-bottom: var(--space-2);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.opcao {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-3);
+  align-items: start;
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-3);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  cursor: pointer;
+}
+
+.opcao:has(input:checked) {
+  border-color: var(--brand-100);
+  background: var(--surface-brand);
+}
+
+.opcao input {
+  width: var(--space-5);
+  height: var(--space-5);
+  margin: 0;
+  accent-color: var(--brand-100);
+}
+
+.opcao__titulo {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.opcao__descricao {
+  grid-column: 2;
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* ---------- Tabelas ---------- */
+
+.regiao-tabela {
+  /* position: relative contém os textos .so-leitor (absolutos) da tabela; sem isso eles
+     escapam da rolagem interna e alargam a página (WCAG 1.4.10). */
+  position: relative;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  overscroll-behavior-x: contain;
+}
+
+/* Região alta: rola também na vertical, para o cabeçalho fixo (.tabela--cabecalho-fixo). */
+.regiao-tabela--alta {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabela__legenda {
+  caption-side: top;
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-weight: var(--fonte-titulo-p-peso);
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  border-bottom: 1px solid var(--border-100);
+}
+
+.tabela th,
+.tabela td {
+  padding: var(--space-2) var(--space-4);
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border-100);
+}
+
+.tabela thead th {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+  white-space: nowrap;
+  background: var(--surface-100);
+  border-bottom: 2px solid var(--border-100);
+}
+
+/* Cabeçalho que acompanha a rolagem vertical (use com .regiao-tabela--alta). */
+.tabela--cabecalho-fixo thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* Linhas alternadas, discretas (opcional). A linha selecionada e a inativa não são afetadas. */
+.tabela--zebra tbody tr:nth-child(even):not(.tabela__linha--selecionada) > * {
+  background: var(--surface-100);
+}
+
+/* Realce ao passar o ponteiro: só onde existe ponteiro, e nunca sobre a linha selecionada. */
+@media (hover: hover) {
+  .tabela tbody tr:hover:not(.tabela__linha--selecionada) > * {
+    background: var(--surface-100);
+  }
+
+  .tabela--zebra tbody tr:hover:not(.tabela__linha--selecionada) > * {
+    background: var(--surface-300);
+  }
+}
+
+.tabela tbody th {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.tabela tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.tabela .numero {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Coluna centralizada (ex.: células de estado, selos). */
+.tabela .centro {
+  text-align: center;
+}
+
+/* Coluna que não quebra linha (datas, nomes curtos). */
+.tabela .sem-quebra {
+  white-space: nowrap;
+}
+
+.tabela__linha--inativa > * {
+  color: var(--ink-200);
+}
+
+/* Linha selecionada: contorno de 2 px em brand-100 (3:1 contra as superfícies, ADR-0012);
+   o fundo surface-brand é só reforço. */
+.tabela__linha--selecionada > * {
+  background: var(--surface-brand);
+  box-shadow:
+    inset 0 2px 0 var(--brand-100),
+    inset 0 -2px 0 var(--brand-100);
+}
+
+.tabela__linha--selecionada > :first-child {
+  box-shadow:
+    inset 0 2px 0 var(--brand-100),
+    inset 0 -2px 0 var(--brand-100),
+    inset 2px 0 0 var(--brand-100);
+}
+
+.tabela__linha--selecionada > :last-child {
+  box-shadow:
+    inset 0 2px 0 var(--brand-100),
+    inset 0 -2px 0 var(--brand-100),
+    inset -2px 0 0 var(--brand-100);
+}
+
+.tabela__acoes {
+  min-width: 9rem;
+}
+
+.tabela__linha--clicavel {
+  cursor: pointer;
+}
+
+.tabela__linha--clicavel:hover > * {
+  background: var(--surface-200);
+}
+
+.tabela__linha--clicavel:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: -2px;
+}
+
+/* Textos longos sem espaço (e-mail) quebram dentro da célula, e não alargam a tabela. */
+.tabela .quebra {
+  overflow-wrap: anywhere;
+  min-width: 8rem;
+}
+
+@media (max-width: 1023.98px) {
+  .tabela th,
+  .tabela td {
+    padding: var(--space-2) var(--space-3);
+  }
+}
+
+/* Selo de situação: texto sempre presente, a cor só reforça. */
+.selo {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pilula);
+  border: 1px solid var(--border-100);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  white-space: nowrap;
+}
+
+.selo--atencao {
+  border-color: var(--alerta-atencao);
+  color: var(--estado-nao-atingido-texto);
+  background: color-mix(in srgb, var(--alerta-atencao) var(--estado-opacidade-fundo), transparent);
+}
+
+.selo--ok {
+  border-color: var(--estado-atingido);
+  color: var(--estado-atingido-texto);
+  background: color-mix(in srgb, var(--estado-atingido) var(--estado-opacidade-fundo), transparent);
+}
+
+/* ---------- Abas ---------- */
+
+.abas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.abas__lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  border-bottom: 1px solid var(--border-100);
+}
+
+.abas__aba {
+  min-height: var(--alvo-toque-minimo);
+  padding: 0 var(--space-4);
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--ink-200);
+  font-weight: var(--fonte-corpo-forte-peso);
+  cursor: pointer;
+}
+
+.abas__aba[aria-selected='true'] {
+  color: var(--brand-200);
+  border-bottom-color: var(--brand-100);
+}
+
+.abas__aba:hover {
+  color: var(--ink-100);
+}
+
+.abas__painel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* ---------- Confirmação em linha ---------- */
+
+.confirmacao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--alerta-atencao);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  white-space: normal;
+  max-width: 32rem;
+}
+
+.confirmacao__pergunta {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* ---------- Senha temporária ---------- */
+
+.senha-temporaria {
+  display: inline-block;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-m);
+  background: var(--surface-300);
+  font-family: var(--fonte-codigo-familia);
+  font-size: var(--fonte-titulo-m-tamanho);
+  line-height: var(--fonte-titulo-m-entrelinha);
+  letter-spacing: 0.05em;
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Lista de definição (modo leitura) ---------- */
+
+.definicoes {
+  display: grid;
+  grid-template-columns: minmax(10rem, max-content) 1fr;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+
+.definicoes dt {
+  color: var(--ink-200);
+}
+
+.definicoes dd {
+  margin: 0;
+}
+
+@media (max-width: 599.98px) {
+  .definicoes {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .definicoes dd {
+    margin-bottom: var(--space-2);
+  }
+}
+
+.cartao--destaque {
+  border-color: var(--brand-100);
+  background: var(--surface-brand);
+}
+
+/* Campo cujo rótulo já está no cabeçalho da coluna: rótulo só para leitor de tela. */
+.campo--rotulo-oculto .campo__rotulo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Paginação (ADR-0013) ---------- */
+
+.paginacao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.paginacao__situacao {
+  margin: 0;
+  text-align: center;
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.paginacao__linhas {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.paginacao__rotulo {
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+  white-space: nowrap;
+}
+
+.paginacao__select {
+  font-size: var(--fonte-pequeno-tamanho);
+  min-height: var(--alvo-toque-minimo);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border-controle);
+  border-radius: var(--radius-m);
+  background: var(--surface-200);
+  color: var(--ink-100);
+  cursor: pointer;
+}
+
+.paginacao__info {
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.paginacao__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.paginacao__pagina {
+  font-size: var(--fonte-pequeno-tamanho);
+  color: var(--ink-200);
+  white-space: nowrap;
+  min-width: 4rem;
+  text-align: center;
+}
+
+.paginacao__btn {
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  padding: 0;
+}
+
+/* Em 320 px, os dois botões dividem a linha e a situação fica acima deles. */
+@media (max-width: 399.98px) {
+  .paginacao__situacao {
+    order: -1;
+    flex-basis: 100%;
+  }
+
+  .paginacao .botao {
+    flex: 1 1 0;
+  }
+}
+
+/* ---------- Busca ---------- */
+
+.busca {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.busca .campo {
+  flex: 1 1 14rem;
+}
+
+/* =====================================================================
+   Utilitários reutilizáveis (fundação visual). Somente tokens.
+   Catálogo e regras de uso em docs/design/README.md.
+   ===================================================================== */
+
+/* ---------- Ritmo vertical e agrupamento ---------- */
+
+/* Pilha vertical: filhos separados por 16 px. Variantes: --p (8 px), --g (24 px). */
+.pilha {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.pilha--p {
+  gap: var(--space-2);
+}
+
+.pilha--g {
+  gap: var(--space-5);
+}
+
+/* Linha que quebra: filhos lado a lado, alinhados ao centro. */
+.agrupar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+/* Variações de .acoes: alinhar à direita ou separar as pontas. */
+.acoes--fim {
+  justify-content: flex-end;
+}
+
+.acoes--entre {
+  justify-content: space-between;
+}
+
+/* Rodapé de formulário: separa as ações dos campos. */
+.formulario__rodape {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-100);
+}
+
+/* ---------- Cabeçalho de página ---------- */
+
+/* Título (h1), subtítulo opcional e ações da página, na mesma linha quando cabe. */
+.pagina-cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.pagina-cabecalho__texto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.pagina-cabecalho__subtitulo {
+  color: var(--ink-200);
+}
+
+/* ---------- Texto ---------- */
+
+/* Parágrafos longos: linha de no máximo 70 caracteres. */
+.texto-leitura {
+  max-width: 70ch;
+}
+
+.texto-forte {
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+.texto-micro {
+  font-size: var(--fonte-micro-tamanho);
+  line-height: var(--fonte-micro-entrelinha);
+  font-weight: var(--fonte-micro-peso);
+}
+
+/* Texto de erro fora de um campo (a mensagem sempre vem escrita; a cor só reforça). */
+.texto-erro {
+  color: var(--alerta-critico);
+  font-weight: var(--fonte-corpo-forte-peso);
+}
+
+/* Marca de campo obrigatório: asterisco depois do rótulo, com o texto "obrigatório" para leitor. */
+.campo__obrigatorio {
+  color: var(--alerta-critico);
+  margin-left: var(--space-1);
+}
+
+/* ---------- Grade de cartões e métricas ---------- */
+
+.grade-cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--space-4);
+  align-items: stretch;
+}
+
+/* Valor em destaque (nota, contagem, frequência). Nota nula: escreva "—", nunca "0". */
+.metrica {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.metrica__valor {
+  font-size: var(--fonte-nota-tamanho);
+  line-height: var(--fonte-nota-entrelinha);
+  font-weight: var(--fonte-nota-peso);
+  font-variant-numeric: tabular-nums;
+}
+
+.metrica__rotulo {
+  color: var(--ink-200);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+}
+
+/* Cartão compacto (menos respiro), para listas de cartões. */
+.cartao--compacto {
+  padding: var(--space-4);
+  gap: var(--space-3);
+}
+
+/* Cartão como bloco sem borda, só um agrupamento sobre surface-300. */
+.cartao--sutil {
+  background: var(--surface-300);
+  border-color: transparent;
+}
+
+/* ---------- Estados de tela: carregando, vazio, erro ---------- */
+
+/* Bloco central com título, texto e ação. Use no lugar de parágrafos soltos. Em erro e em
+   carregando, o contêiner leva role="alert" / role="status" (veja EstadoTela). */
+.estado-tela {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-6) var(--space-4);
+  border: 1px dashed var(--border-200);
+  border-radius: var(--radius-g);
+  background: var(--surface-200);
+  text-align: center;
+}
+
+.estado-tela__titulo {
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+}
+
+.estado-tela__texto {
+  max-width: 48ch;
+  color: var(--ink-200);
+}
+
+.estado-tela .acoes {
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
+.estado-tela--erro {
+  border-style: solid;
+  border-color: var(--alerta-critico);
+  background: color-mix(
+    in srgb,
+    var(--alerta-critico) var(--estado-opacidade-fundo),
+    var(--surface-200)
+  );
+}
+
+.estado-tela--carregando {
+  border-style: solid;
+  border-color: var(--border-100);
+}
+
+/* Linha de esqueleto (carregamento de lista): barras neutras, sem animação. */
+.esqueleto {
+  height: var(--space-4);
+  border-radius: var(--radius-p);
+  background: var(--surface-300);
+}
+
+.esqueleto + .esqueleto {
+  margin-top: var(--space-3);
+}
+
+/* ---------- Tablet (768 a 1023 px) ---------- */
+
+@media (max-width: 1023.98px) {
+  .grade-cartoes {
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+
+  .pagina-cabecalho {
+    align-items: flex-start;
+  }
+}
+
+/* =====================================================================
+   Composição (M23, ADR-0030, padrão "o diário, não o painel"). Somente
+   tokens. Catálogo em docs/design/README.md, seção "Padrões de composição".
+   ===================================================================== */
+
+/* ---------- Lista com régua (B2): item homogêneo sem cartão próprio ----------
+   Use para listas de itens do mesmo tipo (pendências, alertas, objetivos, cartões
+   de chamada). O cartão (.cartao) continua para um objeto único: confirmação,
+   estado vazio, resumo do dia. */
+.lista-regua {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.lista-regua__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  min-height: calc(var(--alvo-toque-minimo) + var(--space-2));
+  padding: var(--space-2) var(--space-1);
+  border-bottom: 1px solid var(--border-100);
+}
+
+.lista-regua__item:last-child {
+  border-bottom: 0;
+}
+
+/* ---------- Ação de linha discreta (B4) ----------
+   Ícone/link no fim da linha, só onde a ação cabe; não repete botão contornado
+   em toda linha de uma lista homogênea. */
+.acao-linha {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--alvo-toque-minimo);
+  min-height: var(--alvo-toque-minimo);
+  margin-left: auto;
+  border-radius: var(--radius-m);
+  background: transparent;
+  color: var(--ink-200);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.acao-linha:hover {
+  background: var(--surface-300);
+  color: var(--ink-100);
+}
+
+/* ---------- Cabeçalho de seção (B6/B7): contraste e cor neutra ----------
+   .secao__cabecalho já existe para o layout (título + ações na mesma linha);
+   esta regra cuida da tipografia do título dentro dele, em qualquer nível de
+   cabeçalho (h2 ou h3, conforme a tela). brand-100 fica só para o interativo. */
+.secao__cabecalho h2,
+.secao__cabecalho h3 {
+  font-size: var(--fonte-titulo-p-tamanho);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  font-weight: var(--fonte-titulo-p-peso);
+  color: var(--ink-200);
+}
+
+/* ---------- Tabela: coluna numérica alinhada à direita (B5) ---------- */
+.numero {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Tabela: frequência abaixo do mínimo (B5) ----------
+   Cor crítica nunca sozinha: peso maior e um ícone com aria-hidden, ao lado do
+   texto do leitor de tela que já descreve a situação. */
+.tabela__alerta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--alerta-critico);
+  font-weight: var(--fonte-corpo-forte-peso);
+}

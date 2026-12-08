@@ -1,0 +1,39 @@
+.seletor-contexto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-2) var(--space-3);
+}
+
+.seletor-contexto__campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 10rem;
+}
+
+.seletor-contexto__campo label {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+}
+
+.seletor-contexto__campo select {
+  min-height: var(--alvo-toque-minimo);
+}
+
+.seletor-contexto__aviso {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+}
+
+@media (max-width: 1023.98px) {
+  .seletor-contexto__campo {
+    flex: 1 1 9rem;
+    min-width: 0;
+  }
+}

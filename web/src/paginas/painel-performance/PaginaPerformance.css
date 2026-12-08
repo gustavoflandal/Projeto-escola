@@ -1,0 +1,413 @@
+/* =========================================================
+ * Painel de Performance Pedagógica
+ * Tokens de cor exclusivamente de tokens.css — sem hex.
+ * ========================================================= */
+
+.painel {
+  padding: var(--space-5) var(--space-4);
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* ── Stat Cards ── */
+
+.painel__estats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.painel__estat {
+  background: var(--surface-200);
+  border: 1px solid var(--border-100);
+  border-left: 3px solid var(--estat-cor, var(--border-200));
+  border-radius: var(--radius-m);
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-height: var(--alvo-toque-minimo);
+}
+
+/* ── Linha de Gráficos ── */
+
+.painel__linha-graficos {
+  display: grid;
+  grid-template-columns: 1fr minmax(200px, 230px) minmax(200px, 230px);
+  gap: var(--space-4);
+  align-items: start;
+}
+
+/* ── Bloco (card genérico) ── */
+
+.painel__bloco {
+  background: var(--surface-200);
+  border: 1px solid var(--border-100);
+  border-radius: var(--radius-m);
+  padding: var(--space-5);
+}
+
+.painel__bloco-titulo {
+  font-size: var(--fonte-titulo-p-tamanho);
+  font-weight: var(--fonte-titulo-p-peso);
+  line-height: var(--fonte-titulo-p-entrelinha);
+  color: var(--ink-200);
+  margin: 0 0 var(--space-4);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+}
+
+/* ── Gráfico de Barras Horizontais ── */
+
+.painel__barras {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.painel__barra-linha {
+  display: grid;
+  grid-template-columns: minmax(80px, 130px) 1fr 3rem;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--alvo-toque-minimo);
+}
+
+.painel__barra-rotulo {
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.painel__barra-trilha {
+  position: relative;
+  background: var(--surface-300);
+  border-radius: var(--radius-pilula);
+  height: 8px;
+  overflow: hidden;
+  cursor: default;
+}
+
+.painel__barra-fill {
+  height: 100%;
+  background: var(--brand-100);
+  border-radius: var(--radius-pilula);
+  transition: width 0.4s ease;
+}
+
+.painel__barra-valor {
+  font-size: var(--fonte-pequeno-tamanho);
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-100);
+  text-align: right;
+}
+
+/* ── Rosca (compartilhada: frequência e objetivos) ── */
+
+.painel__rosca {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.painel__rosca-svg {
+  overflow: visible;
+  width: 140px;
+  height: 140px;
+}
+
+/* Trilha vazia (quando total = 0) */
+.painel__rosca-trilha {
+  stroke: var(--border-100);
+}
+
+/* Textos centrais do SVG */
+.painel__rosca-numero {
+  font-family: var(--fonte-sans);
+  font-size: var(--fonte-nota-tamanho);
+  font-weight: var(--fonte-nota-peso);
+  fill: var(--ink-100);
+}
+
+.painel__rosca-centro-rotulo {
+  font-family: var(--fonte-sans);
+  font-size: var(--fonte-micro-tamanho);
+  fill: var(--ink-300);
+}
+
+.painel__rosca-legenda {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.painel__rosca-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+}
+
+.painel__rosca-cor {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-p);
+  flex-shrink: 0;
+}
+
+.painel__rosca-pct {
+  margin-left: auto;
+  font-weight: var(--fonte-corpo-forte-peso);
+  color: var(--ink-200);
+}
+
+/* ── Gráfico de Evolução Bimestral ── */
+
+.painel__grafico-wrapper {
+  position: relative;
+  overflow-x: auto;
+}
+
+.painel__evolucao-svg {
+  display: block;
+  width: 100%;
+  min-width: 320px;
+}
+
+/* Linhas de grade */
+.painel__evolucao-grade {
+  stroke: var(--border-100);
+  stroke-width: 0.5;
+}
+
+/* Textos dos eixos */
+.painel__evolucao-eixo {
+  font-family: var(--fonte-sans);
+  font-size: 10px;
+  fill: var(--ink-300);
+}
+
+/* Barras interativas */
+.painel__evolucao-barra {
+  cursor: pointer;
+  opacity: 0.88;
+  transition: opacity 0.15s ease;
+}
+
+.painel__evolucao-barra:hover,
+.painel__evolucao-barra:focus-visible {
+  opacity: 1;
+  outline: none;
+}
+
+/* Tooltip flutuante */
+.painel__tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: var(--surface-200);
+  border: 1px solid var(--border-200);
+  border-radius: var(--radius-m);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-100);
+  white-space: nowrap;
+  box-shadow: var(--shadow-m);
+  z-index: 10;
+  transform: translate(0, -100%);
+}
+
+/* Legenda do gráfico de evolução */
+.painel__evolucao-legenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin-top: var(--space-3);
+}
+
+.painel__evolucao-legenda-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fonte-pequeno-tamanho);
+  line-height: var(--fonte-pequeno-entrelinha);
+  color: var(--ink-200);
+}
+
+.painel__evolucao-legenda-cor {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-s);
+  flex-shrink: 0;
+}
+
+/* ── Tabela de Alunos ── */
+
+.painel__tabela-num {
+  color: var(--ink-200);
+  width: 3rem;
+}
+
+/* Badges de situação */
+.painel__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-pilula);
+  font-size: var(--fonte-micro-tamanho);
+  font-weight: var(--fonte-micro-peso);
+  white-space: nowrap;
+  min-height: 22px;
+}
+
+.painel__badge--aprovado {
+  background-color: color-mix(
+    in srgb,
+    var(--estado-atingido) 14%,
+    transparent
+  );
+  color: var(--estado-atingido-texto);
+}
+
+.painel__badge--reprovado {
+  background-color: color-mix(
+    in srgb,
+    var(--alerta-critico) 14%,
+    transparent
+  );
+  color: var(--alerta-critico);
+}
+
+.painel__badge--em-curso {
+  background-color: color-mix(
+    in srgb,
+    var(--estado-nao-atingido) 14%,
+    transparent
+  );
+  color: var(--estado-nao-atingido-texto);
+}
+
+.painel__badge--sem-dados {
+  background-color: color-mix(
+    in srgb,
+    var(--ink-300) 14%,
+    transparent
+  );
+  color: var(--ink-300);
+}
+
+/* =========================================================
+ * Responsividade
+ * ========================================================= */
+
+/* Tablet e mobile (< 1024 px) */
+@media (max-width: 1023px) {
+  .painel {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .painel__estats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .painel__linha-graficos {
+    grid-template-columns: 1fr;
+  }
+
+  .painel__bloco--rosca {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: var(--space-5);
+  }
+
+  .painel__bloco--rosca .painel__bloco-titulo {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .painel__rosca {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .painel__rosca-legenda {
+    width: auto;
+    flex: 1;
+  }
+}
+
+/* Muito pequeno (< 480 px) */
+@media (max-width: 479px) {
+  .painel__estats {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+
+  .painel__estat {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .painel__bloco--rosca {
+    grid-template-columns: 1fr;
+  }
+
+  .painel__rosca {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Rótulo textual de média parcial: a cor nunca carrega sozinha o significado */
+.painel__parcial,
+.painel__detalhe {
+  font-size: var(--fonte-micro-tamanho);
+  color: var(--ink-300);
+}
+
+.painel__evolucao-barra--parcial {
+  stroke: var(--ink-300);
+  stroke-width: 1;
+  stroke-dasharray: 3 2;
+}
+
+.painel__evolucao-nota {
+  margin-top: var(--space-3);
+  font-size: var(--fonte-micro-tamanho);
+  color: var(--ink-300);
+}
+
+/* Linha de referência da nota de aprovação (vem do servidor; o valor também aparece em texto). */
+.painel__barra-referencia {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--dado-referencia);
+}
+
+.painel__barras-legenda {
+  margin: 0 0 var(--space-2);
+  color: var(--ink-200);
+  font-size: var(--fonte-micro-tamanho);
+}
+
+.painel__evolucao-referencia {
+  stroke: var(--dado-referencia);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 3;
+}

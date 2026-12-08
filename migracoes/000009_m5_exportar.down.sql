@@ -1,0 +1,2 @@
+-- Reverter a adição de 'exportar' ao enum não é trivial em PostgreSQL (requer recriação do tipo).
+-- Esta migração de down é intencionalmente vazia; o valor extra é inofensivo.
