@@ -21,9 +21,9 @@ import (
 	"github.com/jackc/pgx/v5"
 
 	"alcance/internal/aplicacao"
+	"alcance/internal/config"
 	"alcance/internal/dominio"
 	"alcance/internal/repositorio"
-	"alcance/internal/servico/auditoria"
 	"alcance/internal/servico/autenticacao"
 	"alcance/internal/servico/contraturno"
 	"alcance/internal/servico/escolar"
@@ -86,9 +86,16 @@ func executar() error {
 	}
 	defer b.Fechar()
 
-	// A auditoria é gravada pelo motor real (ADR-0018), com o segredo público de
-	// desenvolvimento: a verificação sai como "atenção", e não como prova.
-	mr, err := aplicacao.NovoMotorReal([]byte(auditoria.SegredoDesenvolvimento), b, slog.New(slog.NewTextHandler(io.Discard, nil)))
+	// A auditoria é gravada pelo motor real (ADR-0018). O segredo vem da mesma leitura que o
+	// servidor, o criar-admin e o extrator usam: com ALCANCE_AUDITORIA_SEGREDO definida, a
+	// trilha nasce selada pelo segredo da instância e o servidor sobe sem recusar a cadeia
+	// (ConferirSegredo, contrato M7b 7.3). Sem a variável, em desenvolvimento, cai no segredo
+	// público e a verificação vale como "atenção", não como prova.
+	cfgAuditoria, err := config.LerAuditoria()
+	if err != nil {
+		return err
+	}
+	mr, err := aplicacao.NovoMotorReal(cfgAuditoria.AuditoriaSegredo, b, slog.New(slog.NewTextHandler(io.Discard, nil)))
 	if err != nil {
 		return err
 	}

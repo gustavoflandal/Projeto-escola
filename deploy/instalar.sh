@@ -63,7 +63,7 @@ resolver() {
 
 passo "2/6  DNS (informativo: só pesa no passo de publicar)"
 IP_VPS=$(curl -fsS --max-time 10 https://api.ipify.org 2>/dev/null || true)
-IP_DNS=$(resolver "$DOMINIO")
+IP_DNS=$(resolver "$DOMINIO" || true)
 if [ -z "$IP_DNS" ]; then
   aviso "$DOMINIO ainda não resolve — crie o registro A antes de publicar no Caddy"
 elif [ "$IP_DNS" = "$IP_VPS" ]; then

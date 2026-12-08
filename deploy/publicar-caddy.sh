@@ -38,7 +38,7 @@ docker exec "$CADDY" wget -q -O /dev/null "http://${ALVO}/" 2>/dev/null \
 ok "o Caddy alcança $ALVO"
 
 IP_VPS=$(curl -fsS --max-time 10 https://api.ipify.org 2>/dev/null || true)
-IP_DNS=$(resolver "$DOMINIO")
+IP_DNS=$(resolver "$DOMINIO" || true)
 [ -n "$IP_DNS" ] || falha "$DOMINIO não resolve. Crie o registro A na Hostinger
          (hPanel > Domínios > syncrofin.com.br > DNS, tipo A, nome 'alcance', valor $IP_VPS)
          e espere propagar. Publicar sem DNS queima tentativas no Let's Encrypt."

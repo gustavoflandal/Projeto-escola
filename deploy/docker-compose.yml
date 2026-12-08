@@ -99,6 +99,9 @@ services:
     image: alcance-semeador:demo
     # Mesmo uid do app: os anexos semeados nascem com o dono certo.
     user: "65532:65532"
+    # Precisa do MESMO segredo de auditoria do app: a trilha nasce selada por ele, e o
+    # servidor recusa subir se a cadeia estiver assinada por outro segredo (M7b 7.3).
+    env_file: .env
     depends_on:
       db:
         condition: service_healthy
