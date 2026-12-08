@@ -1,0 +1,19 @@
+# Semeador da massa de demonstração (ferramentas/demo), em imagem separada da de
+# produção: a imagem do servidor não leva ferramenta capaz de apagar esquema.
+# O contexto de build é a raiz do repositório (ver deploy/docker-compose.yml).
+
+FROM golang:1.25-alpine AS go
+WORKDIR /src
+COPY go.mod go.sum ./
+RUN go mod download
+# As migrações são embarcadas no pacote `migracoes` (go:embed), por isso entram no build.
+COPY internal internal
+COPY migracoes migracoes
+COPY ferramentas ferramentas
+RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/semeador ./ferramentas/demo
+
+FROM gcr.io/distroless/static-debian12:nonroot
+WORKDIR /app
+COPY --from=go /out/semeador /app/semeador
+USER nonroot
+ENTRYPOINT ["/app/semeador"]

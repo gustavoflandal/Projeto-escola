@@ -1,0 +1,120 @@
+# Implantação do Alcance em DEMONSTRAÇÃO, em https://alcance.syncrofin.com.br.
+#
+# Mesmo desenho do /pdv-lev, do /enterprise e da landing /alcance: cada aplicação
+# sobe no seu próprio compose e entra na rede do Caddy que já atende 80/443 na VPS.
+# Quem publica para fora é o Caddy, que fala com o contêiner pelo nome na 8090.
+#
+# Portas de host já ocupadas na VPS: 8090 (pdv-lev-landing), 8091
+# (syncrofin-enterprise-landing), 8092 (alcance-landing). Esta usa 8093 e só em
+# 127.0.0.1, para teste de dentro do servidor.
+#
+# O banco se chama alcance_demo de propósito: o semeador da massa fictícia
+# (ferramentas/demo) só aceita banco terminado em _demo e recusa
+# ALCANCE_AMBIENTE=producao. Daí o ambiente aqui ser "homologacao", que mantém
+# as exigências sérias — HTTPS, cookie Secure e segredo de auditoria próprio.
+
+name: alcance-demo
+
+x-registro: &registro
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: alcance-demo-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: alcance
+      POSTGRES_PASSWORD: ${POSTGRES_SENHA:?defina POSTGRES_SENHA no deploy/.env}
+      POSTGRES_DB: alcance_demo
+    volumes:
+      - dados-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U alcance -d alcance_demo"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    logging: *registro
+    # Sem `ports`: o banco não é publicado nem em 127.0.0.1. Quem precisa dele
+    # está na rede interna deste compose.
+
+  # A imagem do servidor é distroless e roda como nonroot (uid 65532). Um volume
+  # nomeado nasce pertencendo ao root, e aí o app não gravaria anexo nenhum.
+  # Este passo acerta o dono uma vez, antes de o app subir.
+  prepara-anexos:
+    image: alpine:3.21
+    command: ["sh", "-c", "chown -R 65532:65532 /vol"]
+    volumes:
+      - anexos:/vol
+    restart: "no"
+    logging: *registro
+
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: alcance:demo
+    container_name: alcance-demo
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      prepara-anexos:
+        condition: service_completed_successfully
+    # O .env traz os segredos e a faixa do proxy; o que não muda fica fixado abaixo.
+    env_file: .env
+    environment:
+      ALCANCE_AMBIENTE: homologacao
+      ALCANCE_URL_PUBLICA: https://alcance.syncrofin.com.br
+      ALCANCE_COOKIE_SEGURO: "true"
+      ALCANCE_PORTA: "8090"
+      ALCANCE_WEB_DIR: /app/web
+      ALCANCE_DIR_ANEXOS: /app/dados/anexos
+      ALCANCE_BANCO_URL: postgres://alcance:${POSTGRES_SENHA:?defina POSTGRES_SENHA no deploy/.env}@db:5432/alcance_demo?sslmode=disable
+    ports:
+      - "127.0.0.1:8093:8090"
+    volumes:
+      - anexos:/app/dados/anexos
+    # A parada ordenada (HTTP, fila de auditoria e selagem) pede até 25 s.
+    stop_grace_period: 30s
+    logging: *registro
+    networks:
+      - default
+      - proxy
+
+  # Massa de demonstração. Não sobe junto com o compose (está num profile):
+  #   docker compose run --rm semeador
+  # Apaga e recria o esquema do alcance_demo a cada execução.
+  semeador:
+    profiles: ["manutencao"]
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.semeador
+    image: alcance-semeador:demo
+    # Mesmo uid do app: os anexos semeados nascem com o dono certo.
+    user: "65532:65532"
+    depends_on:
+      db:
+        condition: service_healthy
+      prepara-anexos:
+        condition: service_completed_successfully
+    environment:
+      ALCANCE_AMBIENTE: homologacao
+      ALCANCE_BANCO_URL: postgres://alcance:${POSTGRES_SENHA:?defina POSTGRES_SENHA no deploy/.env}@db:5432/alcance_demo?sslmode=disable
+      ALCANCE_DIR_ANEXOS: /app/dados/anexos
+    volumes:
+      - anexos:/app/dados/anexos
+    restart: "no"
+    logging: *registro
+
+volumes:
+  dados-db:
+  anexos:
+
+networks:
+  proxy:
+    external: true
+    name: syncrofin-pessoal_default

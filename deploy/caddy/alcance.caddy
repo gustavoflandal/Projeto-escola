@@ -1,0 +1,12 @@
+# Alcance (demonstração) — https://alcance.syncrofin.com.br
+#
+# Isto é um bloco de SITE: vai no fim do Caddyfile, FORA do bloco de
+# syncrofin.com.br. Não encoste nos `handle` do /pdv-lev, /enterprise e /alcance.
+#
+# O Caddy emite e renova o certificado sozinho, desde que o registro A de
+# alcance.syncrofin.com.br já aponte para esta VPS e a porta 80 esteja aberta.
+# O contêiner é alcançado pelo nome, pela rede syncrofin-pessoal_default.
+alcance.syncrofin.com.br {
+	encode zstd gzip
+	reverse_proxy alcance-demo:8090
+}
