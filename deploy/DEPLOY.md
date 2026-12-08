@@ -12,14 +12,15 @@ O subdomínio custa um registro A e nada de código.
 |---|---|
 | Contêineres | `alcance-demo` (aplicação), `alcance-demo-db` (banco) |
 | Pasta na VPS | `/opt/alcance` |
-| Porta local | `127.0.0.1:8093` (só para teste dentro da VPS) |
+| Porta local | `127.0.0.1:8094` (só para teste dentro da VPS) |
 | Rede do proxy | `syncrofin-pessoal_default` (externa) |
 | Proxy | `syncrofin-pessoal-caddy-1` |
 | Ambiente | `homologacao` — HTTPS, cookie `Secure` e segredo de auditoria próprio |
 | Banco | `alcance_demo`, só na rede interna (sem porta publicada) |
 
-Portas de host já em uso: 8090 (`pdv-lev-landing`), 8091
-(`syncrofin-enterprise-landing`), 8092 (`alcance-landing`).
+Portas de host já em uso (conferido em 2026-12-08): 8090 (`pdv-lev-landing`),
+8091 (`syncrofin-enterprise-landing`), 8092 (`alcance-landing`), 8093
+(`fabric-landing`). O `planner-landing` não publica porta no host.
 
 **Por que `homologacao` e não `producao`.** O semeador da massa fictícia
 (`ferramentas/demo`) tem duas travas no próprio código: recusa
@@ -128,7 +129,7 @@ docker compose up -d --build app
 docker compose ps
 
 echo "=== TESTE LOCAL (espera 200) ==="
-curl -sI http://127.0.0.1:8093/ | head -3
+curl -sI http://127.0.0.1:8094/ | head -3
 
 echo "=== O CADDY ENXERGA O CONTEINER? (espera 200) ==="
 docker exec syncrofin-pessoal-caddy-1 wget -qS -O /dev/null http://alcance-demo:8090/ 2>&1 | head -3

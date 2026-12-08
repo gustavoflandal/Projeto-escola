@@ -8,7 +8,7 @@
 # de demonstração de propósito:  SEMEAR=1 ./instalar.sh
 set -Eeuo pipefail
 
-PORTA_HOST=8093
+PORTA_HOST=8094
 REDE_PROXY=syncrofin-pessoal_default
 CADDY=syncrofin-pessoal-caddy-1
 DOMINIO=alcance.syncrofin.com.br

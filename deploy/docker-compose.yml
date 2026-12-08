@@ -4,9 +4,12 @@
 # sobe no seu próprio compose e entra na rede do Caddy que já atende 80/443 na VPS.
 # Quem publica para fora é o Caddy, que fala com o contêiner pelo nome na 8090.
 #
-# Portas de host já ocupadas na VPS: 8090 (pdv-lev-landing), 8091
-# (syncrofin-enterprise-landing), 8092 (alcance-landing). Esta usa 8093 e só em
-# 127.0.0.1, para teste de dentro do servidor.
+# Portas de host já ocupadas na VPS (conferido em 2026-12-08): 8090
+# (pdv-lev-landing), 8091 (syncrofin-enterprise-landing), 8092 (alcance-landing),
+# 8093 (fabric-landing). Esta usa 8094 e só em 127.0.0.1, para teste de dentro do
+# servidor. O planner-landing não publica porta: o Caddy o alcança pelo nome. Dá
+# para fazer igual aqui — basta remover as duas linhas de `ports` abaixo —, mas a
+# porta local ajuda a saber de quem é a culpa quando aparece um 502.
 #
 # O banco se chama alcance_demo de propósito: o semeador da massa fictícia
 # (ferramentas/demo) só aceita banco terminado em _demo e recusa
@@ -75,7 +78,7 @@ services:
       ALCANCE_DIR_ANEXOS: /app/dados/anexos
       ALCANCE_BANCO_URL: postgres://alcance:${POSTGRES_SENHA:?defina POSTGRES_SENHA no deploy/.env}@db:5432/alcance_demo?sslmode=disable
     ports:
-      - "127.0.0.1:8093:8090"
+      - "127.0.0.1:8094:8090"
     volumes:
       - anexos:/app/dados/anexos
     # A parada ordenada (HTTP, fila de auditoria e selagem) pede até 25 s.
