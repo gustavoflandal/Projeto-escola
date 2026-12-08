@@ -20,7 +20,6 @@ conferencia*.md
 # --- Go ---
 /bin/
 /dist/
-*.exe
 *.test
 *.out
 coverage*.html
